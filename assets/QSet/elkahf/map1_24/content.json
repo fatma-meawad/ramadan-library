@@ -1,0 +1,869 @@
+{
+  "introPage": {
+    "showIntroPage": false,
+    "startButtonText": "Start Quiz",
+    "introduction": ""
+  },
+  "progressType": "dots",
+  "passPercentage": 50,
+  "questions": [
+    {
+      "params": {
+        "media": {
+          "disableImageZooming": false
+        },
+        "answers": [
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">هذا غير صحيح. الكلمة ليست من أصل عربي رغم أنها أصبحت جزءًا من اللغة العربية بعد أن استخدمها العرب.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">عربي</p>"
+          },
+          {
+            "correct": true,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">صحيح! كلمة 'إِسْتَبْرَقٍ' هي من أصل فارسي، وقد أصبحت جزءًا من اللغة العربية بعد أن استخدمها العرب.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">فارسي</p>"
+          },
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">هذا غير صحيح. الأصل الحبشي مرتبط بكلمة أخرى وهي 'آمين' وليس 'إِسْتَبْرَقٍ'.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">حبشي</p>"
+          },
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">هذا غير صحيح. الأصل اليمني مرتبط بكلمة أخرى وهي 'آمين' وليس 'إِسْتَبْرَقٍ'.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">يمني</p>"
+          }
+        ],
+        "overallFeedback": [
+          {
+            "from": 0,
+            "to": 100
+          }
+        ],
+        "behaviour": {
+          "enableRetry": true,
+          "enableSolutionsButton": true,
+          "enableCheckButton": true,
+          "type": "single",
+          "singlePoint": true,
+          "randomAnswers": true,
+          "showSolutionsRequiresInput": true,
+          "confirmCheckDialog": false,
+          "confirmRetryDialog": false,
+          "autoCheck": true,
+          "passPercentage": 100,
+          "showScorePoints": true
+        },
+        "UI": {
+          "checkAnswerButton": "Check",
+          "submitAnswerButton": "Submit",
+          "showSolutionButton": "Show solution",
+          "tryAgainButton": "Retry",
+          "tipsLabel": "Show tip",
+          "scoreBarLabel": "You got :num out of :total points",
+          "tipAvailable": "Tip available",
+          "feedbackAvailable": "Feedback available",
+          "readFeedback": "Read feedback",
+          "wrongAnswer": "Wrong answer",
+          "correctAnswer": "Correct answer"
+        },
+        "confirmCheck": {
+          "header": "Finish?",
+          "body": "Are you sure you wish to finish?",
+          "cancelLabel": "Cancel",
+          "confirmLabel": "Finish"
+        },
+        "confirmRetry": {
+          "header": "Retry?",
+          "body": "Are you sure you wish to retry?",
+          "cancelLabel": "Cancel",
+          "confirmLabel": "Confirm"
+        },
+        "question": "<p> </p><p style=\"text-align:left\">ما هو أصل كلمة 'إِسْتَبْرَقٍ' المذكورة في القرآن الكريم؟</p><p> </p>"
+      },
+      "library": "H5P.MultiChoice 1.16",
+      "metadata": {
+        "contentType": "Multiple Choice",
+        "license": "U",
+        "title": "ما هو أصل كلمة 'إِسْتَبْرَقٍ' المذكورة في القرآن الكريم؟",
+        "authors": [],
+        "changes": [],
+        "extraTitle": "ما هو أصل كلمة 'إِسْتَبْرَقٍ' المذكورة في القرآن الكريم؟"
+      },
+      "subContentId": "dfcee9de-1fb1-4d70-9114-e7d8f0f37f3a"
+    },
+    {
+      "params": {
+        "media": {
+          "disableImageZooming": false
+        },
+        "answers": [
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">هذا غير صحيح. الكلمات لم تكن جديدة على اللغة العربية بل كانت مستخدمة من قبل العرب.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">لأن هذه الكلمات كانت جديدة على اللغة العربية</p>"
+          },
+          {
+            "correct": true,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">صحيح! القرآن استخدم هذه الكلمات لأنها كانت سائدة على ألسنة العرب وقت نزوله وأصبحت جزءًا من لغتهم.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">لأن هذه الكلمات كانت سائدة على ألسنة العرب وقت نزول القرآن</p>"
+          },
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">هذا غير صحيح. القرآن لم يأتِ لإدخال كلمات جديدة إلى اللغة العربية بل لتبليغ الرسالة بلغة العرب.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">لأن القرآن أراد إدخال كلمات جديدة إلى اللغة العربية</p>"
+          },
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">هذا غير صحيح. الدقة في التعبير ليست السبب الرئيسي لاستخدام هذه الكلمات في القرآن.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">لأن هذه الكلمات كانت أكثر دقة في التعبير عن المعاني</p>"
+          }
+        ],
+        "overallFeedback": [
+          {
+            "from": 0,
+            "to": 100
+          }
+        ],
+        "behaviour": {
+          "enableRetry": true,
+          "enableSolutionsButton": true,
+          "enableCheckButton": true,
+          "type": "single",
+          "singlePoint": true,
+          "randomAnswers": true,
+          "showSolutionsRequiresInput": true,
+          "confirmCheckDialog": false,
+          "confirmRetryDialog": false,
+          "autoCheck": true,
+          "passPercentage": 100,
+          "showScorePoints": true
+        },
+        "UI": {
+          "checkAnswerButton": "Check",
+          "submitAnswerButton": "Submit",
+          "showSolutionButton": "Show solution",
+          "tryAgainButton": "Retry",
+          "tipsLabel": "Show tip",
+          "scoreBarLabel": "You got :num out of :total points",
+          "tipAvailable": "Tip available",
+          "feedbackAvailable": "Feedback available",
+          "readFeedback": "Read feedback",
+          "wrongAnswer": "Wrong answer",
+          "correctAnswer": "Correct answer"
+        },
+        "confirmCheck": {
+          "header": "Finish?",
+          "body": "Are you sure you wish to finish?",
+          "cancelLabel": "Cancel",
+          "confirmLabel": "Finish"
+        },
+        "confirmRetry": {
+          "header": "Retry?",
+          "body": "Are you sure you wish to retry?",
+          "cancelLabel": "Cancel",
+          "confirmLabel": "Confirm"
+        },
+        "question": "<p> </p><p style=\"text-align:left\">لماذا استخدم القرآن الكريم كلمات غير عربية مثل 'إِسْتَبْرَقٍ' و'القسطاس'؟</p><p> </p>"
+      },
+      "library": "H5P.MultiChoice 1.16",
+      "metadata": {
+        "contentType": "Multiple Choice",
+        "license": "U",
+        "title": "لماذا استخدم القرآن الكريم كلمات غير عربية مثل 'إِسْتَبْرَقٍ' و'القسطاس'؟",
+        "authors": [],
+        "changes": [],
+        "extraTitle": "لماذا استخدم القرآن الكريم كلمات غير عربية مثل 'إِسْتَبْرَقٍ' و'القسطاس'؟"
+      },
+      "subContentId": "3c81ab23-fc2e-4dff-8c66-06fc5b332017"
+    },
+    {
+      "params": {
+        "media": {
+          "disableImageZooming": false
+        },
+        "answers": [
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">هذا غير صحيح. 'الأرائك' ليست كراسي عادية بل لها مميزات خاصة.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">الكراسي العادية</p>"
+          },
+          {
+            "correct": true,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">صحيح! 'الأرائك' هي السرر التي لها حلية مثل الناموسية.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">السرر المزينة</p>"
+          },
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">هذا غير صحيح. 'الأرائك' لا تشير إلى الوسائد الكبيرة.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">الوسائد الكبيرة</p>"
+          },
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">هذا غير صحيح. 'الأرائك' لا تعني الأرضية المفروشة.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">الأرضية المفروشة</p>"
+          }
+        ],
+        "overallFeedback": [
+          {
+            "from": 0,
+            "to": 100
+          }
+        ],
+        "behaviour": {
+          "enableRetry": true,
+          "enableSolutionsButton": true,
+          "enableCheckButton": true,
+          "type": "single",
+          "singlePoint": true,
+          "randomAnswers": true,
+          "showSolutionsRequiresInput": true,
+          "confirmCheckDialog": false,
+          "confirmRetryDialog": false,
+          "autoCheck": true,
+          "passPercentage": 100,
+          "showScorePoints": true
+        },
+        "UI": {
+          "checkAnswerButton": "Check",
+          "submitAnswerButton": "Submit",
+          "showSolutionButton": "Show solution",
+          "tryAgainButton": "Retry",
+          "tipsLabel": "Show tip",
+          "scoreBarLabel": "You got :num out of :total points",
+          "tipAvailable": "Tip available",
+          "feedbackAvailable": "Feedback available",
+          "readFeedback": "Read feedback",
+          "wrongAnswer": "Wrong answer",
+          "correctAnswer": "Correct answer"
+        },
+        "confirmCheck": {
+          "header": "Finish?",
+          "body": "Are you sure you wish to finish?",
+          "cancelLabel": "Cancel",
+          "confirmLabel": "Finish"
+        },
+        "confirmRetry": {
+          "header": "Retry?",
+          "body": "Are you sure you wish to retry?",
+          "cancelLabel": "Cancel",
+          "confirmLabel": "Confirm"
+        },
+        "question": "<p> </p><p style=\"text-align:left\">ما معنى 'الأرائك' في قوله تعالى: {مُّتَّكِئِينَ فِيهَا عَلَى الأرآئك}؟</p><p> </p>"
+      },
+      "library": "H5P.MultiChoice 1.16",
+      "metadata": {
+        "contentType": "Multiple Choice",
+        "license": "U",
+        "title": "ما معنى 'الأرائك' في قوله تعالى: {مُّتَّكِئِينَ فِيهَا عَلَى الأرآئك}؟",
+        "authors": [],
+        "changes": [],
+        "extraTitle": "ما معنى 'الأرائك' في قوله تعالى: {مُّتَّكِئِينَ فِيهَا عَلَى الأرآئك}؟"
+      },
+      "subContentId": "b49b4db9-335f-4640-bc7b-113547a2b562"
+    },
+    {
+      "params": {
+        "media": {
+          "disableImageZooming": false
+        },
+        "answers": [
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">هذا غير صحيح. ضرب الأمثال ليس لتقليل شأن أحد بل لتوضيح المعاني.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">لتقليل شأن المخاطبين</p>"
+          },
+          {
+            "correct": true,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">صحيح! ضرب الأمثال في القرآن الكريم يهدف إلى إثارة الانتباه وتوضيح المعاني الغامضة.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">لإثارة الانتباه وتوضيح المعاني الغامضة</p>"
+          },
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">هذا غير صحيح. الغرض ليس إظهار تفوق اللغة العربية بل تبليغ الرسالة بشكل واضح.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">لإظهار تفوق اللغة العربية</p>"
+          },
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">هذا غير صحيح. التحدي ليس الغرض الرئيسي من ضرب الأمثال في القرآن.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">لتحدي العرب بلغتهم</p>"
+          }
+        ],
+        "overallFeedback": [
+          {
+            "from": 0,
+            "to": 100
+          }
+        ],
+        "behaviour": {
+          "enableRetry": true,
+          "enableSolutionsButton": true,
+          "enableCheckButton": true,
+          "type": "single",
+          "singlePoint": true,
+          "randomAnswers": true,
+          "showSolutionsRequiresInput": true,
+          "confirmCheckDialog": false,
+          "confirmRetryDialog": false,
+          "autoCheck": true,
+          "passPercentage": 100,
+          "showScorePoints": true
+        },
+        "UI": {
+          "checkAnswerButton": "Check",
+          "submitAnswerButton": "Submit",
+          "showSolutionButton": "Show solution",
+          "tryAgainButton": "Retry",
+          "tipsLabel": "Show tip",
+          "scoreBarLabel": "You got :num out of :total points",
+          "tipAvailable": "Tip available",
+          "feedbackAvailable": "Feedback available",
+          "readFeedback": "Read feedback",
+          "wrongAnswer": "Wrong answer",
+          "correctAnswer": "Correct answer"
+        },
+        "confirmCheck": {
+          "header": "Finish?",
+          "body": "Are you sure you wish to finish?",
+          "cancelLabel": "Cancel",
+          "confirmLabel": "Finish"
+        },
+        "confirmRetry": {
+          "header": "Retry?",
+          "body": "Are you sure you wish to retry?",
+          "cancelLabel": "Cancel",
+          "confirmLabel": "Confirm"
+        },
+        "question": "<p> </p><p style=\"text-align:left\">ما هو الغرض من ضرب الأمثال في القرآن الكريم كما في قوله تعالى: {واضرب لهُمْ مَّثَلاً رَّجُلَيْنِ}؟</p><p> </p>"
+      },
+      "library": "H5P.MultiChoice 1.16",
+      "metadata": {
+        "contentType": "Multiple Choice",
+        "license": "U",
+        "title": "ما هو الغرض من ضرب الأمثال في القرآن الكريم كما في قوله تعالى: {واضرب لهُمْ مَّثَلاً رَّجُلَيْنِ}؟",
+        "authors": [],
+        "changes": [],
+        "extraTitle": "ما هو الغرض من ضرب الأمثال في القرآن الكريم كما في قوله تعالى: {واضرب لهُمْ مَّثَلاً رَّجُلَيْنِ}؟"
+      },
+      "subContentId": "a61570ff-0206-44fc-a4da-76e49963a642"
+    },
+    {
+      "params": {
+        "media": {
+          "disableImageZooming": false
+        },
+        "answers": [
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">هذا غير صحيح. القرآن لا يعترف بتفوق لغات أخرى بل يستخدم ما كان متداولًا بين العرب.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">بأن القرآن يعترف بتفوق اللغات الأخرى على العربية</p>"
+          },
+          {
+            "correct": true,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">صحيح! هذه الكلمات كانت جزءًا من اللغة العربية المستخدمة وقت نزول القرآن وأصبحت عربية بالاستعمال.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">بأن هذه الكلمات كانت جزءًا من اللغة العربية المستخدمة وقت نزول القرآن</p>"
+          },
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">هذا غير صحيح. القرآن لم يهدف إلى توحيد اللغات تحت اللغة العربية.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">بأن القرآن يهدف إلى توحيد اللغات تحت اللغة العربية</p>"
+          },
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">هذا غير صحيح. الانتشار ليس السبب الرئيسي لاستخدام هذه الكلمات.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">بأن هذه الكلمات كانت أكثر انتشارًا من الكلمات العربية</p>"
+          }
+        ],
+        "overallFeedback": [
+          {
+            "from": 0,
+            "to": 100
+          }
+        ],
+        "behaviour": {
+          "enableRetry": true,
+          "enableSolutionsButton": true,
+          "enableCheckButton": true,
+          "type": "single",
+          "singlePoint": true,
+          "randomAnswers": true,
+          "showSolutionsRequiresInput": true,
+          "confirmCheckDialog": false,
+          "confirmRetryDialog": false,
+          "autoCheck": true,
+          "passPercentage": 100,
+          "showScorePoints": true
+        },
+        "UI": {
+          "checkAnswerButton": "Check",
+          "submitAnswerButton": "Submit",
+          "showSolutionButton": "Show solution",
+          "tryAgainButton": "Retry",
+          "tipsLabel": "Show tip",
+          "scoreBarLabel": "You got :num out of :total points",
+          "tipAvailable": "Tip available",
+          "feedbackAvailable": "Feedback available",
+          "readFeedback": "Read feedback",
+          "wrongAnswer": "Wrong answer",
+          "correctAnswer": "Correct answer"
+        },
+        "confirmCheck": {
+          "header": "Finish?",
+          "body": "Are you sure you wish to finish?",
+          "cancelLabel": "Cancel",
+          "confirmLabel": "Finish"
+        },
+        "confirmRetry": {
+          "header": "Retry?",
+          "body": "Are you sure you wish to retry?",
+          "cancelLabel": "Cancel",
+          "confirmLabel": "Confirm"
+        },
+        "question": "<p> </p><p style=\"text-align:left\">كيف يمكن تفسير استخدام القرآن الكريم لكلمات غير عربية في سياقه؟</p><p> </p>"
+      },
+      "library": "H5P.MultiChoice 1.16",
+      "metadata": {
+        "contentType": "Multiple Choice",
+        "license": "U",
+        "title": "كيف يمكن تفسير استخدام القرآن الكريم لكلمات غير عربية في سياقه؟",
+        "authors": [],
+        "changes": [],
+        "extraTitle": "كيف يمكن تفسير استخدام القرآن الكريم لكلمات غير عربية في سياقه؟"
+      },
+      "subContentId": "facd0094-32cb-42b5-94b6-d3e2b83f6296"
+    },
+    {
+      "params": {
+        "media": {
+          "disableImageZooming": false
+        },
+        "answers": [
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">هذا غير صحيح. المثل لا يتحدث عن تفوق مؤمن على كافر بل عن مصير كل منهما.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">تفوق المؤمن الفقير على الكافر الغني دائمًا</p>"
+          },
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">هذا غير دقيق. رغم أن الحياة الدنيا زائلة إلا أن المثل يركز على مصير القسمين في الآخرة.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">أن الحياة الدنيا زائلة ولا قيمة للغنى والجاه فيها</p>"
+          },
+          {
+            "correct": true,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">صحيح! المثل يوضح أن الناس ينقسمون إلى متكبر وضعيف، ولكن الله يسوي بينهم في الآخرة.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">أن الناس ينقسمون إلى قسمين: متكبر وضعيف، والله يسوي بينهم في الآخرة</p>"
+          },
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">هذا جزء من الحقيقة، لكن المثل أعمق من ذلك حيث يتناول مصير القسمين.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">أن الكافر الغني سيندم يوم القيامة على كفره</p>"
+          }
+        ],
+        "overallFeedback": [
+          {
+            "from": 0,
+            "to": 100
+          }
+        ],
+        "behaviour": {
+          "enableRetry": true,
+          "enableSolutionsButton": true,
+          "enableCheckButton": true,
+          "type": "single",
+          "singlePoint": true,
+          "randomAnswers": true,
+          "showSolutionsRequiresInput": true,
+          "confirmCheckDialog": false,
+          "confirmRetryDialog": false,
+          "autoCheck": true,
+          "passPercentage": 100,
+          "showScorePoints": true
+        },
+        "UI": {
+          "checkAnswerButton": "Check",
+          "submitAnswerButton": "Submit",
+          "showSolutionButton": "Show solution",
+          "tryAgainButton": "Retry",
+          "tipsLabel": "Show tip",
+          "scoreBarLabel": "You got :num out of :total points",
+          "tipAvailable": "Tip available",
+          "feedbackAvailable": "Feedback available",
+          "readFeedback": "Read feedback",
+          "wrongAnswer": "Wrong answer",
+          "correctAnswer": "Correct answer"
+        },
+        "confirmCheck": {
+          "header": "Finish?",
+          "body": "Are you sure you wish to finish?",
+          "cancelLabel": "Cancel",
+          "confirmLabel": "Finish"
+        },
+        "confirmRetry": {
+          "header": "Retry?",
+          "body": "Are you sure you wish to retry?",
+          "cancelLabel": "Cancel",
+          "confirmLabel": "Confirm"
+        },
+        "question": "<p> </p><p style=\"text-align:left\">ما الدروس المستفادة من المثل الذي ضربه الله في قوله تعالى: {واضرب لهُمْ مَّثَلاً رَّجُلَيْنِ}؟</p><p> </p>"
+      },
+      "library": "H5P.MultiChoice 1.16",
+      "metadata": {
+        "contentType": "Multiple Choice",
+        "license": "U",
+        "title": "ما الدروس المستفادة من المثل الذي ضربه الله في قوله تعالى: {واضرب لهُمْ مَّثَلاً رَّجُلَيْنِ}؟",
+        "authors": [],
+        "changes": [],
+        "extraTitle": "ما الدروس المستفادة من المثل الذي ضربه الله في قوله تعالى: {واضرب لهُمْ مَّثَلاً رَّجُلَيْنِ}؟"
+      },
+      "subContentId": "f8c160ea-0a4d-41b4-8aa9-3e1cb765435a"
+    },
+    {
+      "params": {
+        "media": {
+          "disableImageZooming": false
+        },
+        "answers": [
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">هذا غير عملي. القرآن نفسه استخدم كلمات غير عربية عندما كانت شائعة ومفهومة.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">رفض استخدام أي كلمة غير عربية في الحديث</p>"
+          },
+          {
+            "correct": true,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">صحيح! المبدأ القرآني يقبل الكلمات غير العربية إذا كانت شائعة ومفهومة بين الناس.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">تقبل الكلمة إذا كانت شائعة الاستخدام ومفهومة بين الناس</p>"
+          },
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">هذا غير مفيد. استبدال الكلمة بكلمة غير مستخدمة لا يحقق الفهم والتواصل.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">استبدال الكلمة الأجنبية بكلمة عربية قديمة غير مستخدمة</p>"
+          },
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">هذا غير بناء. الانتقاد لا يساعد في التواصل، والأفضل تقبل ما هو شائع ومفهوم.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">انتقاد الشخص لاستخدامه كلمات غير عربية</p>"
+          }
+        ],
+        "overallFeedback": [
+          {
+            "from": 0,
+            "to": 100
+          }
+        ],
+        "behaviour": {
+          "enableRetry": true,
+          "enableSolutionsButton": true,
+          "enableCheckButton": true,
+          "type": "single",
+          "singlePoint": true,
+          "randomAnswers": true,
+          "showSolutionsRequiresInput": true,
+          "confirmCheckDialog": false,
+          "confirmRetryDialog": false,
+          "autoCheck": true,
+          "passPercentage": 100,
+          "showScorePoints": true
+        },
+        "UI": {
+          "checkAnswerButton": "Check",
+          "submitAnswerButton": "Submit",
+          "showSolutionButton": "Show solution",
+          "tryAgainButton": "Retry",
+          "tipsLabel": "Show tip",
+          "scoreBarLabel": "You got :num out of :total points",
+          "tipAvailable": "Tip available",
+          "feedbackAvailable": "Feedback available",
+          "readFeedback": "Read feedback",
+          "wrongAnswer": "Wrong answer",
+          "correctAnswer": "Correct answer"
+        },
+        "confirmCheck": {
+          "header": "Finish?",
+          "body": "Are you sure you wish to finish?",
+          "cancelLabel": "Cancel",
+          "confirmLabel": "Finish"
+        },
+        "confirmRetry": {
+          "header": "Retry?",
+          "body": "Are you sure you wish to retry?",
+          "cancelLabel": "Cancel",
+          "confirmLabel": "Confirm"
+        },
+        "question": "<p> </p><p style=\"text-align:left\">إذا رأى شخص حديثًا يستخدم كلمة أجنبية في حديثه باللغة العربية، كيف يمكن تطبيق المبدأ القرآني في استخدام الكلمات غير العربية في هذا الموقف؟</p><p> </p>"
+      },
+      "library": "H5P.MultiChoice 1.16",
+      "metadata": {
+        "contentType": "Multiple Choice",
+        "license": "U",
+        "title": "إذا رأى شخص حديثًا يستخدم كلمة أجنبية في حديثه باللغة العربية، كيف يمكن تطبيق المبدأ القرآني في استخدام الكلمات غير العربية في هذا الموقف؟",
+        "authors": [],
+        "changes": [],
+        "extraTitle": "إذا رأى شخص حديثًا يستخدم كلمة أجنبية في حديثه باللغة العربية، كيف يمكن تطبيق المبدأ القرآني في استخدام الكلمات غير العربية في هذا الموقف؟"
+      },
+      "subContentId": "7d70f9b7-75cb-41ae-82f4-267284d52344"
+    },
+    {
+      "params": {
+        "media": {
+          "disableImageZooming": false
+        },
+        "answers": [
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">هذا ليس السبب الرئيسي. السهولة في النطق ليست معيارًا قرآنًا.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">بأنها كلمة سهلة النطق مقارنة بكلمة 'مصرف'</p>"
+          },
+          {
+            "correct": true,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">صحيح! القبول بناءً على شيوع الاستخدام والفهم هو المبدأ القرآني.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">بأنها أصبحت شائعة الاستخدام ومفهومة بين الناس</p>"
+          },
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">هذا غير كاف. الحداثة ليست معيارًا، بل الشيوع والفه.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">بأنها كلمة حديثة ولا تتعارض مع القرآن</p>"
+          },
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">هذا غير دقيق. القرآن لا يشجع على استخدام الكلمات الأجنبية لذاتها بل لقبولها إذا كانت شائعة.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">بأن القرآن يشجع على استخدام الكلمات الأجنبية</p>"
+          }
+        ],
+        "overallFeedback": [
+          {
+            "from": 0,
+            "to": 100
+          }
+        ],
+        "behaviour": {
+          "enableRetry": true,
+          "enableSolutionsButton": true,
+          "enableCheckButton": true,
+          "type": "single",
+          "singlePoint": true,
+          "randomAnswers": true,
+          "showSolutionsRequiresInput": true,
+          "confirmCheckDialog": false,
+          "confirmRetryDialog": false,
+          "autoCheck": true,
+          "passPercentage": 100,
+          "showScorePoints": true
+        },
+        "UI": {
+          "checkAnswerButton": "Check",
+          "submitAnswerButton": "Submit",
+          "showSolutionButton": "Show solution",
+          "tryAgainButton": "Retry",
+          "tipsLabel": "Show tip",
+          "scoreBarLabel": "You got :num out of :total points",
+          "tipAvailable": "Tip available",
+          "feedbackAvailable": "Feedback available",
+          "readFeedback": "Read feedback",
+          "wrongAnswer": "Wrong answer",
+          "correctAnswer": "Correct answer"
+        },
+        "confirmCheck": {
+          "header": "Finish?",
+          "body": "Are you sure you wish to finish?",
+          "cancelLabel": "Cancel",
+          "confirmLabel": "Finish"
+        },
+        "confirmRetry": {
+          "header": "Retry?",
+          "body": "Are you sure you wish to retry?",
+          "cancelLabel": "Cancel",
+          "confirmLabel": "Confirm"
+        },
+        "question": "<p> </p><p style=\"text-align:left\">في نقاش حول استخدام كلمة 'بنك' في اللغة العربية، كيف يمكن الدفاع عن قبولها بناءً على المبدأ القرآني؟</p><p> </p>"
+      },
+      "library": "H5P.MultiChoice 1.16",
+      "metadata": {
+        "contentType": "Multiple Choice",
+        "license": "U",
+        "title": "في نقاش حول استخدام كلمة 'بنك' في اللغة العربية، كيف يمكن الدفاع عن قبولها بناءً على المبدأ القرآني؟",
+        "authors": [],
+        "changes": [],
+        "extraTitle": "في نقاش حول استخدام كلمة 'بنك' في اللغة العربية، كيف يمكن الدفاع عن قبولها بناءً على المبدأ القرآني؟"
+      },
+      "subContentId": "3b13719b-01a0-40c7-9244-34f72e4732d7"
+    }
+  ],
+  "disableBackwardsNavigation": false,
+  "randomQuestions": false,
+  "endGame": {
+    "showResultPage": true,
+    "showSolutionButton": true,
+    "showRetryButton": true,
+    "noResultMessage": "Finished",
+    "message": "Your result:",
+    "scoreBarLabel": "You got @finals out of @totals points",
+    "overallFeedback": [
+      {
+        "from": 0,
+        "to": 100
+      }
+    ],
+    "solutionButtonText": "Show solution",
+    "retryButtonText": "Retry",
+    "finishButtonText": "Finish",
+    "submitButtonText": "Submit",
+    "showAnimations": false,
+    "skippable": false,
+    "skipButtonText": "Skip video"
+  },
+  "override": {
+    "checkButton": true
+  },
+  "texts": {
+    "prevButton": "Previous question",
+    "nextButton": "Next question",
+    "finishButton": "Finish",
+    "submitButton": "Submit",
+    "textualProgress": "Question: @current of @total questions",
+    "jumpToQuestion": "Question %d of %total",
+    "questionLabel": "Question",
+    "readSpeakerProgress": "Question @current of @total",
+    "unansweredText": "Unanswered",
+    "answeredText": "Answered",
+    "currentQuestionText": "Current question",
+    "navigationLabel": "Questions"
+  },
+  "backgroundImage": {
+    "path": "../../../images/Fatiha5.png",
+    "mime": "image/png",
+    "copyright": {
+      "license": "U"
+    },
+    "width": 52,
+    "height": 52
+  },
+  "headline": null
+}

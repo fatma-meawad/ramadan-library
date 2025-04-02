@@ -1,0 +1,869 @@
+{
+  "introPage": {
+    "showIntroPage": false,
+    "startButtonText": "Start Quiz",
+    "introduction": ""
+  },
+  "progressType": "dots",
+  "passPercentage": 50,
+  "questions": [
+    {
+      "params": {
+        "media": {
+          "disableImageZooming": false
+        },
+        "answers": [
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">لم يذكر النص أن ملابسهم كانت مخيفة، بل هيئتهم العامة.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">لأنهم كانوا يلبسون ملابس مخيفة</p>"
+          },
+          {
+            "correct": true,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">صحيح، النص يوضح أن هيئتهم كانت توحي بالرعب مما جعل الناس يخافون منهم.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">لأن هيئتهم كانت توحي بالرعب</p>"
+          },
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">لم يرد في النص أي ذكر لأصوات يصدرونها.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">لأنهم كانوا يصدرون أصواتاً مرعبة</p>"
+          },
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">الظلام لم يكن السبب في خوف الناس منهم، بل هيئتهم.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">لأن المكان كان مظلماً</p>"
+          }
+        ],
+        "overallFeedback": [
+          {
+            "from": 0,
+            "to": 100
+          }
+        ],
+        "behaviour": {
+          "enableRetry": true,
+          "enableSolutionsButton": true,
+          "enableCheckButton": true,
+          "type": "single",
+          "singlePoint": true,
+          "randomAnswers": true,
+          "showSolutionsRequiresInput": true,
+          "confirmCheckDialog": false,
+          "confirmRetryDialog": false,
+          "autoCheck": true,
+          "passPercentage": 100,
+          "showScorePoints": true
+        },
+        "UI": {
+          "checkAnswerButton": "Check",
+          "submitAnswerButton": "Submit",
+          "showSolutionButton": "Show solution",
+          "tryAgainButton": "Retry",
+          "tipsLabel": "Show tip",
+          "scoreBarLabel": "You got :num out of :total points",
+          "tipAvailable": "Tip available",
+          "feedbackAvailable": "Feedback available",
+          "readFeedback": "Read feedback",
+          "wrongAnswer": "Wrong answer",
+          "correctAnswer": "Correct answer"
+        },
+        "confirmCheck": {
+          "header": "Finish?",
+          "body": "Are you sure you wish to finish?",
+          "cancelLabel": "Cancel",
+          "confirmLabel": "Finish"
+        },
+        "confirmRetry": {
+          "header": "Retry?",
+          "body": "Are you sure you wish to retry?",
+          "cancelLabel": "Cancel",
+          "confirmLabel": "Confirm"
+        },
+        "question": "<p> </p><p style=\"text-align:left\">ما هو سبب خوف الناس من أصحاب الكهف عندما يطلع عليهم إنسان؟</p><p> </p>"
+      },
+      "library": "H5P.MultiChoice 1.16",
+      "metadata": {
+        "contentType": "Multiple Choice",
+        "license": "U",
+        "title": "ما هو سبب خوف الناس من أصحاب الكهف عندما يطلع عليهم إنسان؟",
+        "authors": [],
+        "changes": [],
+        "extraTitle": "ما هو سبب خوف الناس من أصحاب الكهف عندما يطلع عليهم إنسان؟"
+      },
+      "subContentId": "c9aa52ea-0404-46d6-9fcd-598007e6ccdd"
+    },
+    {
+      "params": {
+        "media": {
+          "disableImageZooming": false
+        },
+        "answers": [
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">هذه المدة ذكرت في قصة أخرى في القرآن، وليس في قصة أصحاب الكهف.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">مائة سنة</p>"
+          },
+          {
+            "correct": true,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">صحيح، النص يذكر أنهم ناموا ثلاثمائة سنة وتسع سنين.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">ثلاثمائة سنة وتسع سنين</p>"
+          },
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">هذه المدة غير مذكورة في النص.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">خمسون سنة</p>"
+          },
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">هذه المدة غير مذكورة في النص.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">عشرون سنة</p>"
+          }
+        ],
+        "overallFeedback": [
+          {
+            "from": 0,
+            "to": 100
+          }
+        ],
+        "behaviour": {
+          "enableRetry": true,
+          "enableSolutionsButton": true,
+          "enableCheckButton": true,
+          "type": "single",
+          "singlePoint": true,
+          "randomAnswers": true,
+          "showSolutionsRequiresInput": true,
+          "confirmCheckDialog": false,
+          "confirmRetryDialog": false,
+          "autoCheck": true,
+          "passPercentage": 100,
+          "showScorePoints": true
+        },
+        "UI": {
+          "checkAnswerButton": "Check",
+          "submitAnswerButton": "Submit",
+          "showSolutionButton": "Show solution",
+          "tryAgainButton": "Retry",
+          "tipsLabel": "Show tip",
+          "scoreBarLabel": "You got :num out of :total points",
+          "tipAvailable": "Tip available",
+          "feedbackAvailable": "Feedback available",
+          "readFeedback": "Read feedback",
+          "wrongAnswer": "Wrong answer",
+          "correctAnswer": "Correct answer"
+        },
+        "confirmCheck": {
+          "header": "Finish?",
+          "body": "Are you sure you wish to finish?",
+          "cancelLabel": "Cancel",
+          "confirmLabel": "Finish"
+        },
+        "confirmRetry": {
+          "header": "Retry?",
+          "body": "Are you sure you wish to retry?",
+          "cancelLabel": "Cancel",
+          "confirmLabel": "Confirm"
+        },
+        "question": "<p> </p><p style=\"text-align:left\">كم سنة نام أصحاب الكهف؟</p><p> </p>"
+      },
+      "library": "H5P.MultiChoice 1.16",
+      "metadata": {
+        "contentType": "Multiple Choice",
+        "license": "U",
+        "title": "كم سنة نام أصحاب الكهف؟",
+        "authors": [],
+        "changes": [],
+        "extraTitle": "كم سنة نام أصحاب الكهف؟"
+      },
+      "subContentId": "5c015c2e-4814-4b9e-8194-d826cd91e79f"
+    },
+    {
+      "params": {
+        "media": {
+          "disableImageZooming": false
+        },
+        "answers": [
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">هذا جزء من السبب، ولكن النص يوضح أن عدم تغير حالهم كان الدليل الرئيسي.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">لأنهم لم يشعروا بمرور الوقت أثناء نومهم</p>"
+          },
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">لم يكونوا يعرفون المدة الحقيقية، بل استندوا إلى عدم التغير فيهم.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">لأنهم كانوا يعرفون أنهم ناموا لفترة قصيرة فقط</p>"
+          },
+          {
+            "correct": true,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">صحيح، النص يذكر أنهم لم يجدوا في أنفسهم تغيراً يدل على مرور زمن طويل.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">لأنهم لم يجدوا في أنفسهم تغيراً يدل على مرور زمن طويل</p>"
+          },
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">لا يوجد في النص ما يشير إلى أنهم كانوا يكذبون.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">لأنهم كانوا يكذبون</p>"
+          }
+        ],
+        "overallFeedback": [
+          {
+            "from": 0,
+            "to": 100
+          }
+        ],
+        "behaviour": {
+          "enableRetry": true,
+          "enableSolutionsButton": true,
+          "enableCheckButton": true,
+          "type": "single",
+          "singlePoint": true,
+          "randomAnswers": true,
+          "showSolutionsRequiresInput": true,
+          "confirmCheckDialog": false,
+          "confirmRetryDialog": false,
+          "autoCheck": true,
+          "passPercentage": 100,
+          "showScorePoints": true
+        },
+        "UI": {
+          "checkAnswerButton": "Check",
+          "submitAnswerButton": "Submit",
+          "showSolutionButton": "Show solution",
+          "tryAgainButton": "Retry",
+          "tipsLabel": "Show tip",
+          "scoreBarLabel": "You got :num out of :total points",
+          "tipAvailable": "Tip available",
+          "feedbackAvailable": "Feedback available",
+          "readFeedback": "Read feedback",
+          "wrongAnswer": "Wrong answer",
+          "correctAnswer": "Correct answer"
+        },
+        "confirmCheck": {
+          "header": "Finish?",
+          "body": "Are you sure you wish to finish?",
+          "cancelLabel": "Cancel",
+          "confirmLabel": "Finish"
+        },
+        "confirmRetry": {
+          "header": "Retry?",
+          "body": "Are you sure you wish to retry?",
+          "cancelLabel": "Cancel",
+          "confirmLabel": "Confirm"
+        },
+        "question": "<p> </p><p style=\"text-align:left\">لماذا قال أصحاب الكهف أنهم لبثوا يوماً أو بعض يوم؟</p><p> </p>"
+      },
+      "library": "H5P.MultiChoice 1.16",
+      "metadata": {
+        "contentType": "Multiple Choice",
+        "license": "U",
+        "title": "لماذا قال أصحاب الكهف أنهم لبثوا يوماً أو بعض يوم؟",
+        "authors": [],
+        "changes": [],
+        "extraTitle": "لماذا قال أصحاب الكهف أنهم لبثوا يوماً أو بعض يوم؟"
+      },
+      "subContentId": "499b9e0a-3bba-4666-8128-58e2755ec437"
+    },
+    {
+      "params": {
+        "media": {
+          "disableImageZooming": false
+        },
+        "answers": [
+          {
+            "correct": true,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">صحيح، النص يذكر أن الطعام بقى طازجاً دليلاً على يوم أو بعض يوم، والحمار تحول إلى عظام دليلاً على مائة عام.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">بقاء الطعام طازجاً وتحول الحمار إلى عظام بالية</p>"
+          },
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">لم يذكر النص أي تغير في شعر العزير.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">تغير لون شعر العزير إلى البياض</p>"
+          },
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">لم يرد في النص أي ذكر لصوت من السماء.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">سماع صوت من السماء يخبره بالمدة</p>"
+          },
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">لم يرد في النص أي ذكر لأشخاص آخرين يخبرونه بالمدة.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">رؤية أشخاص آخرين يخبرونه بالمدة</p>"
+          }
+        ],
+        "overallFeedback": [
+          {
+            "from": 0,
+            "to": 100
+          }
+        ],
+        "behaviour": {
+          "enableRetry": true,
+          "enableSolutionsButton": true,
+          "enableCheckButton": true,
+          "type": "single",
+          "singlePoint": true,
+          "randomAnswers": true,
+          "showSolutionsRequiresInput": true,
+          "confirmCheckDialog": false,
+          "confirmRetryDialog": false,
+          "autoCheck": true,
+          "passPercentage": 100,
+          "showScorePoints": true
+        },
+        "UI": {
+          "checkAnswerButton": "Check",
+          "submitAnswerButton": "Submit",
+          "showSolutionButton": "Show solution",
+          "tryAgainButton": "Retry",
+          "tipsLabel": "Show tip",
+          "scoreBarLabel": "You got :num out of :total points",
+          "tipAvailable": "Tip available",
+          "feedbackAvailable": "Feedback available",
+          "readFeedback": "Read feedback",
+          "wrongAnswer": "Wrong answer",
+          "correctAnswer": "Correct answer"
+        },
+        "confirmCheck": {
+          "header": "Finish?",
+          "body": "Are you sure you wish to finish?",
+          "cancelLabel": "Cancel",
+          "confirmLabel": "Finish"
+        },
+        "confirmRetry": {
+          "header": "Retry?",
+          "body": "Are you sure you wish to retry?",
+          "cancelLabel": "Cancel",
+          "confirmLabel": "Confirm"
+        },
+        "question": "<p> </p><p style=\"text-align:left\">ما الدليل الذي قدمه الله على صدق القولين في قصة العزير؟</p><p> </p>"
+      },
+      "library": "H5P.MultiChoice 1.16",
+      "metadata": {
+        "contentType": "Multiple Choice",
+        "license": "U",
+        "title": "ما الدليل الذي قدمه الله على صدق القولين في قصة العزير؟",
+        "authors": [],
+        "changes": [],
+        "extraTitle": "ما الدليل الذي قدمه الله على صدق القولين في قصة العزير؟"
+      },
+      "subContentId": "fe9b43f6-7669-42cd-85a5-71b39974c2ae"
+    },
+    {
+      "params": {
+        "media": {
+          "disableImageZooming": false
+        },
+        "answers": [
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">لم يذكر النص أنهم كانوا يفضلون الطعام الفاخر، بل الطيب والحلال.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">أنهم كانوا يفضلون الطعام الفاخر فقط</p>"
+          },
+          {
+            "correct": true,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">صحيح، النص يوضح حرصهم على اختيار أطيب وأطهر الطعام وأبعده عن الحرام.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">أنهم كانوا حريصين على أكل الحلال والطيب من الطعام</p>"
+          },
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">لم يرد في النص أي ذكر لخوفهم من تسمم الطعام.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">أنهم كانوا يخافون من تسمم الطعام</p>"
+          },
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">لم يرد في النص أي ذكر لإصابتهم بحساسية تجاه بعض الأطعمة.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">أنهم كانوا يعانون من حساسية تجاه بعض الأطعمة</p>"
+          }
+        ],
+        "overallFeedback": [
+          {
+            "from": 0,
+            "to": 100
+          }
+        ],
+        "behaviour": {
+          "enableRetry": true,
+          "enableSolutionsButton": true,
+          "enableCheckButton": true,
+          "type": "single",
+          "singlePoint": true,
+          "randomAnswers": true,
+          "showSolutionsRequiresInput": true,
+          "confirmCheckDialog": false,
+          "confirmRetryDialog": false,
+          "autoCheck": true,
+          "passPercentage": 100,
+          "showScorePoints": true
+        },
+        "UI": {
+          "checkAnswerButton": "Check",
+          "submitAnswerButton": "Submit",
+          "showSolutionButton": "Show solution",
+          "tryAgainButton": "Retry",
+          "tipsLabel": "Show tip",
+          "scoreBarLabel": "You got :num out of :total points",
+          "tipAvailable": "Tip available",
+          "feedbackAvailable": "Feedback available",
+          "readFeedback": "Read feedback",
+          "wrongAnswer": "Wrong answer",
+          "correctAnswer": "Correct answer"
+        },
+        "confirmCheck": {
+          "header": "Finish?",
+          "body": "Are you sure you wish to finish?",
+          "cancelLabel": "Cancel",
+          "confirmLabel": "Finish"
+        },
+        "confirmRetry": {
+          "header": "Retry?",
+          "body": "Are you sure you wish to retry?",
+          "cancelLabel": "Cancel",
+          "confirmLabel": "Confirm"
+        },
+        "question": "<p> </p><p style=\"text-align:left\">ما الذي يمكن استنتاجه من حرص أصحاب الكهف على تزكية طعامهم؟</p><p> </p>"
+      },
+      "library": "H5P.MultiChoice 1.16",
+      "metadata": {
+        "contentType": "Multiple Choice",
+        "license": "U",
+        "title": "ما الذي يمكن استنتاجه من حرص أصحاب الكهف على تزكية طعامهم؟",
+        "authors": [],
+        "changes": [],
+        "extraTitle": "ما الذي يمكن استنتاجه من حرص أصحاب الكهف على تزكية طعامهم؟"
+      },
+      "subContentId": "55c0039f-92b9-4505-9ae7-a8ae61b80ce2"
+    },
+    {
+      "params": {
+        "media": {
+          "disableImageZooming": false
+        },
+        "answers": [
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">هذا جزء من التفسير، ولكن هناك أسباب أخرى أيضاً.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">أنهم أرادوا إنهاء الجدل حول المدة التي لبثوها</p>"
+          },
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">هذا أيضاً جزء من التفسير، ولكن ليس الوحيد.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">أنهم اعترفوا بعدم قدرتهم على معرفة المدة بدقة</p>"
+          },
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">هذا جزء آخر من التفسير، ولكن هناك أكثر من ذلك.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">أنهم أرادوا تحويل الانتباه إلى أمر أكثر أهمية</p>"
+          },
+          {
+            "correct": true,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">صحيح، جميع الأسباب المذكورة صحيحة وتفسر قولهم.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">جميع ما ذكر</p>"
+          }
+        ],
+        "overallFeedback": [
+          {
+            "from": 0,
+            "to": 100
+          }
+        ],
+        "behaviour": {
+          "enableRetry": true,
+          "enableSolutionsButton": true,
+          "enableCheckButton": true,
+          "type": "single",
+          "singlePoint": true,
+          "randomAnswers": true,
+          "showSolutionsRequiresInput": true,
+          "confirmCheckDialog": false,
+          "confirmRetryDialog": false,
+          "autoCheck": true,
+          "passPercentage": 100,
+          "showScorePoints": true
+        },
+        "UI": {
+          "checkAnswerButton": "Check",
+          "submitAnswerButton": "Submit",
+          "showSolutionButton": "Show solution",
+          "tryAgainButton": "Retry",
+          "tipsLabel": "Show tip",
+          "scoreBarLabel": "You got :num out of :total points",
+          "tipAvailable": "Tip available",
+          "feedbackAvailable": "Feedback available",
+          "readFeedback": "Read feedback",
+          "wrongAnswer": "Wrong answer",
+          "correctAnswer": "Correct answer"
+        },
+        "confirmCheck": {
+          "header": "Finish?",
+          "body": "Are you sure you wish to finish?",
+          "cancelLabel": "Cancel",
+          "confirmLabel": "Finish"
+        },
+        "confirmRetry": {
+          "header": "Retry?",
+          "body": "Are you sure you wish to retry?",
+          "cancelLabel": "Cancel",
+          "confirmLabel": "Confirm"
+        },
+        "question": "<p> </p><p style=\"text-align:left\">كيف يمكن تفسير قول أصحاب الكهف 'ربكم أعلم بما لبثتم'؟</p><p> </p>"
+      },
+      "library": "H5P.MultiChoice 1.16",
+      "metadata": {
+        "contentType": "Multiple Choice",
+        "license": "U",
+        "title": "كيف يمكن تفسير قول أصحاب الكهف 'ربكم أعلم بما لبثتم'؟",
+        "authors": [],
+        "changes": [],
+        "extraTitle": "كيف يمكن تفسير قول أصحاب الكهف 'ربكم أعلم بما لبثتم'؟"
+      },
+      "subContentId": "9f563dd5-eeee-4dbb-bbe7-e476d635a425"
+    },
+    {
+      "params": {
+        "media": {
+          "disableImageZooming": false
+        },
+        "answers": [
+          {
+            "correct": true,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">هذا مشابه لما فعله أصحاب الكهف، حيث لم يجدوا تغيراً يدل على مرور زمن طويل.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">سأعتقد أنني نمت ليوم أو بعض يوم</p>"
+          },
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">هذا حل عملي، ولكن النص يركز على رد فعلهم المباشر دون البحث عن أدلة خارجية.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">سأبحث عن أدلة خارجية مثل التقويم أو الساعة</p>"
+          },
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">هذا أيضاً حل عملي، ولكنه ليس ما فعلوه في القصة.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">سأسأل الآخرين عن المدة</p>"
+          },
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">هذا غير منطقي، لأن النوم نفسه يدل على مرور وقت.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">سأعتقد أن الوقت لم يمر على الإطلاق</p>"
+          }
+        ],
+        "overallFeedback": [
+          {
+            "from": 0,
+            "to": 100
+          }
+        ],
+        "behaviour": {
+          "enableRetry": true,
+          "enableSolutionsButton": true,
+          "enableCheckButton": true,
+          "type": "single",
+          "singlePoint": true,
+          "randomAnswers": true,
+          "showSolutionsRequiresInput": true,
+          "confirmCheckDialog": false,
+          "confirmRetryDialog": false,
+          "autoCheck": true,
+          "passPercentage": 100,
+          "showScorePoints": true
+        },
+        "UI": {
+          "checkAnswerButton": "Check",
+          "submitAnswerButton": "Submit",
+          "showSolutionButton": "Show solution",
+          "tryAgainButton": "Retry",
+          "tipsLabel": "Show tip",
+          "scoreBarLabel": "You got :num out of :total points",
+          "tipAvailable": "Tip available",
+          "feedbackAvailable": "Feedback available",
+          "readFeedback": "Read feedback",
+          "wrongAnswer": "Wrong answer",
+          "correctAnswer": "Correct answer"
+        },
+        "confirmCheck": {
+          "header": "Finish?",
+          "body": "Are you sure you wish to finish?",
+          "cancelLabel": "Cancel",
+          "confirmLabel": "Finish"
+        },
+        "confirmRetry": {
+          "header": "Retry?",
+          "body": "Are you sure you wish to retry?",
+          "cancelLabel": "Cancel",
+          "confirmLabel": "Confirm"
+        },
+        "question": "<p> </p><p style=\"text-align:left\">إذا استيقظت من نوم طويل ولم تجد أي تغير في نفسك أو في محيطك، كيف ستقدر المدة التي نمتها؟</p><p> </p>"
+      },
+      "library": "H5P.MultiChoice 1.16",
+      "metadata": {
+        "contentType": "Multiple Choice",
+        "license": "U",
+        "title": "إذا استيقظت من نوم طويل ولم تجد أي تغير في نفسك أو في محيطك، كيف ستقدر المدة التي نمتها؟",
+        "authors": [],
+        "changes": [],
+        "extraTitle": "إذا استيقظت من نوم طويل ولم تجد أي تغير في نفسك أو في محيطك، كيف ستقدر المدة التي نمتها؟"
+      },
+      "subContentId": "6138e62a-4928-48a1-b17d-de96b7ea2f47"
+    },
+    {
+      "params": {
+        "media": {
+          "disableImageZooming": false
+        },
+        "answers": [
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">هذا جيد، ولكن الاستشارة أفضل للحصول على فهم أعمق.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">أحاول فهم السبب وراء هذا الشعور</p>"
+          },
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">الشكر على النعم مهم، ولكن الفهم أيضًا ضروري.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">أعتقد أن هذا من المعجزات وأشكر الله عليها</p>"
+          },
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">البحث عن تفسيرات علمية مفيد، ولكن لا يغني عن الاستشارة الشرعية.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">أبحث عن تفسيرات علمية للموقف</p>"
+          },
+          {
+            "correct": true,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">صحيح، الاستشارة مع أهل العلم والدين تساعد في فهم مثل هذه المواقف بشكل صحيح.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">أستشير أهل العلم والدين لفهم الموقف</p>"
+          }
+        ],
+        "overallFeedback": [
+          {
+            "from": 0,
+            "to": 100
+          }
+        ],
+        "behaviour": {
+          "enableRetry": true,
+          "enableSolutionsButton": true,
+          "enableCheckButton": true,
+          "type": "single",
+          "singlePoint": true,
+          "randomAnswers": true,
+          "showSolutionsRequiresInput": true,
+          "confirmCheckDialog": false,
+          "confirmRetryDialog": false,
+          "autoCheck": true,
+          "passPercentage": 100,
+          "showScorePoints": true
+        },
+        "UI": {
+          "checkAnswerButton": "Check",
+          "submitAnswerButton": "Submit",
+          "showSolutionButton": "Show solution",
+          "tryAgainButton": "Retry",
+          "tipsLabel": "Show tip",
+          "scoreBarLabel": "You got :num out of :total points",
+          "tipAvailable": "Tip available",
+          "feedbackAvailable": "Feedback available",
+          "readFeedback": "Read feedback",
+          "wrongAnswer": "Wrong answer",
+          "correctAnswer": "Correct answer"
+        },
+        "confirmCheck": {
+          "header": "Finish?",
+          "body": "Are you sure you wish to finish?",
+          "cancelLabel": "Cancel",
+          "confirmLabel": "Finish"
+        },
+        "confirmRetry": {
+          "header": "Retry?",
+          "body": "Are you sure you wish to retry?",
+          "cancelLabel": "Cancel",
+          "confirmLabel": "Confirm"
+        },
+        "question": "<p> </p><p style=\"text-align:left\">كيف تتعامل مع موقف تشعر فيه أن الوقت قد توقف بالنسبة لك بينما استمر للآخرين؟</p><p> </p>"
+      },
+      "library": "H5P.MultiChoice 1.16",
+      "metadata": {
+        "contentType": "Multiple Choice",
+        "license": "U",
+        "title": "كيف تتعامل مع موقف تشعر فيه أن الوقت قد توقف بالنسبة لك بينما استمر للآخرين؟",
+        "authors": [],
+        "changes": [],
+        "extraTitle": "كيف تتعامل مع موقف تشعر فيه أن الوقت قد توقف بالنسبة لك بينما استمر للآخرين؟"
+      },
+      "subContentId": "17fcf0a4-ca4d-431b-9c51-2051aaae25ee"
+    }
+  ],
+  "disableBackwardsNavigation": false,
+  "randomQuestions": false,
+  "endGame": {
+    "showResultPage": true,
+    "showSolutionButton": true,
+    "showRetryButton": true,
+    "noResultMessage": "Finished",
+    "message": "Your result:",
+    "scoreBarLabel": "You got @finals out of @totals points",
+    "overallFeedback": [
+      {
+        "from": 0,
+        "to": 100
+      }
+    ],
+    "solutionButtonText": "Show solution",
+    "retryButtonText": "Retry",
+    "finishButtonText": "Finish",
+    "submitButtonText": "Submit",
+    "showAnimations": false,
+    "skippable": false,
+    "skipButtonText": "Skip video"
+  },
+  "override": {
+    "checkButton": true
+  },
+  "texts": {
+    "prevButton": "Previous question",
+    "nextButton": "Next question",
+    "finishButton": "Finish",
+    "submitButton": "Submit",
+    "textualProgress": "Question: @current of @total questions",
+    "jumpToQuestion": "Question %d of %total",
+    "questionLabel": "Question",
+    "readSpeakerProgress": "Question @current of @total",
+    "unansweredText": "Unanswered",
+    "answeredText": "Answered",
+    "currentQuestionText": "Current question",
+    "navigationLabel": "Questions"
+  },
+  "backgroundImage": {
+    "path": "../../../images/Fatiha5.png",
+    "mime": "image/png",
+    "copyright": {
+      "license": "U"
+    },
+    "width": 52,
+    "height": 52
+  },
+  "headline": null
+}

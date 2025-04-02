@@ -1,0 +1,869 @@
+{
+  "introPage": {
+    "showIntroPage": false,
+    "startButtonText": "Start Quiz",
+    "introduction": ""
+  },
+  "progressType": "dots",
+  "passPercentage": 50,
+  "questions": [
+    {
+      "params": {
+        "media": {
+          "disableImageZooming": false
+        },
+        "answers": [
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">هذا غير صحيح، فالنُّزُل ليس محصوراً في الطعام فقط.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">الطعام المعد للضيوف</p>"
+          },
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">ليس دقيقاً، النُّزُل ليس مرتبطاً بالمناسبات فقط.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">الهدية التي تقدم في المناسبات</p>"
+          },
+          {
+            "correct": true,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">صحيح، النُّزُل هو ما يُعد لإكرام الضيف كما ورد في القرآن.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">ما يُعد لإكرام الضيف</p>"
+          },
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">غير صحيح، النُّزُل ليس له علاقة بالصدقة أو المال.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">المال الذي يعطى للفقراء</p>"
+          }
+        ],
+        "overallFeedback": [
+          {
+            "from": 0,
+            "to": 100
+          }
+        ],
+        "behaviour": {
+          "enableRetry": true,
+          "enableSolutionsButton": true,
+          "enableCheckButton": true,
+          "type": "single",
+          "singlePoint": true,
+          "randomAnswers": true,
+          "showSolutionsRequiresInput": true,
+          "confirmCheckDialog": false,
+          "confirmRetryDialog": false,
+          "autoCheck": true,
+          "passPercentage": 100,
+          "showScorePoints": true
+        },
+        "UI": {
+          "checkAnswerButton": "Check",
+          "submitAnswerButton": "Submit",
+          "showSolutionButton": "Show solution",
+          "tryAgainButton": "Retry",
+          "tipsLabel": "Show tip",
+          "scoreBarLabel": "You got :num out of :total points",
+          "tipAvailable": "Tip available",
+          "feedbackAvailable": "Feedback available",
+          "readFeedback": "Read feedback",
+          "wrongAnswer": "Wrong answer",
+          "correctAnswer": "Correct answer"
+        },
+        "confirmCheck": {
+          "header": "Finish?",
+          "body": "Are you sure you wish to finish?",
+          "cancelLabel": "Cancel",
+          "confirmLabel": "Finish"
+        },
+        "confirmRetry": {
+          "header": "Retry?",
+          "body": "Are you sure you wish to retry?",
+          "cancelLabel": "Cancel",
+          "confirmLabel": "Confirm"
+        },
+        "question": "<p> </p><p style=\"text-align:left\">ما هو المعنى الأساسي لكلمة 'النُّزُل' كما وردت في القرآن الكريم؟</p><p> </p>"
+      },
+      "library": "H5P.MultiChoice 1.16",
+      "metadata": {
+        "contentType": "Multiple Choice",
+        "license": "U",
+        "title": "ما هو المعنى الأساسي لكلمة 'النُّزُل' كما وردت في القرآن الكريم؟",
+        "authors": [],
+        "changes": [],
+        "extraTitle": "ما هو المعنى الأساسي لكلمة 'النُّزُل' كما وردت في القرآن الكريم؟"
+      },
+      "subContentId": "0dfd8252-2d83-4716-be66-4a03421e0115"
+    },
+    {
+      "params": {
+        "media": {
+          "disableImageZooming": false
+        },
+        "answers": [
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">غير صحيح، سورة الدخان تتحدث عن العذاب.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">سورة الدخان</p>"
+          },
+          {
+            "correct": true,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">صحيح، الآية وردت في سورة الكهف.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">سورة الكهف</p>"
+          },
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">غير صحيح، سورة فصلت تذكر نزول الملائكة.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">سورة فصلت</p>"
+          },
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">غير صحيح، سورة الواقعة تذكر النُّزُل في النار.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">سورة الواقعة</p>"
+          }
+        ],
+        "overallFeedback": [
+          {
+            "from": 0,
+            "to": 100
+          }
+        ],
+        "behaviour": {
+          "enableRetry": true,
+          "enableSolutionsButton": true,
+          "enableCheckButton": true,
+          "type": "single",
+          "singlePoint": true,
+          "randomAnswers": true,
+          "showSolutionsRequiresInput": true,
+          "confirmCheckDialog": false,
+          "confirmRetryDialog": false,
+          "autoCheck": true,
+          "passPercentage": 100,
+          "showScorePoints": true
+        },
+        "UI": {
+          "checkAnswerButton": "Check",
+          "submitAnswerButton": "Submit",
+          "showSolutionButton": "Show solution",
+          "tryAgainButton": "Retry",
+          "tipsLabel": "Show tip",
+          "scoreBarLabel": "You got :num out of :total points",
+          "tipAvailable": "Tip available",
+          "feedbackAvailable": "Feedback available",
+          "readFeedback": "Read feedback",
+          "wrongAnswer": "Wrong answer",
+          "correctAnswer": "Correct answer"
+        },
+        "confirmCheck": {
+          "header": "Finish?",
+          "body": "Are you sure you wish to finish?",
+          "cancelLabel": "Cancel",
+          "confirmLabel": "Finish"
+        },
+        "confirmRetry": {
+          "header": "Retry?",
+          "body": "Are you sure you wish to retry?",
+          "cancelLabel": "Cancel",
+          "confirmLabel": "Confirm"
+        },
+        "question": "<p> </p><p style=\"text-align:left\">في أي سورة وردت الآية التي تذكر النُّزُل للضيف في الجنة؟</p><p> </p>"
+      },
+      "library": "H5P.MultiChoice 1.16",
+      "metadata": {
+        "contentType": "Multiple Choice",
+        "license": "U",
+        "title": "في أي سورة وردت الآية التي تذكر النُّزُل للضيف في الجنة؟",
+        "authors": [],
+        "changes": [],
+        "extraTitle": "في أي سورة وردت الآية التي تذكر النُّزُل للضيف في الجنة؟"
+      },
+      "subContentId": "d6ef7d54-8019-44a9-8b1a-ebe50e0e3ab9"
+    },
+    {
+      "params": {
+        "media": {
+          "disableImageZooming": false
+        },
+        "answers": [
+          {
+            "correct": true,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">صحيح، النُّزُل في الجنة للإكرام وفي النار للتهكم.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">في الجنة للإكرام وفي النار للتهكم</p>"
+          },
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">غير صحيح، النُّزُل ليس محصوراً في الطعام والشراب.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">في الجنة للطعام وفي النار للشراب</p>"
+          },
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">غير دقيق، النُّزُل ليس فقط للراحة أو العذاب.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">في الجنة للراحة وفي النار للعذاب</p>"
+          },
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">غير صحيح، هناك فرق واضح في الاستخدام.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">لا فرق بين الاستخدامين</p>"
+          }
+        ],
+        "overallFeedback": [
+          {
+            "from": 0,
+            "to": 100
+          }
+        ],
+        "behaviour": {
+          "enableRetry": true,
+          "enableSolutionsButton": true,
+          "enableCheckButton": true,
+          "type": "single",
+          "singlePoint": true,
+          "randomAnswers": true,
+          "showSolutionsRequiresInput": true,
+          "confirmCheckDialog": false,
+          "confirmRetryDialog": false,
+          "autoCheck": true,
+          "passPercentage": 100,
+          "showScorePoints": true
+        },
+        "UI": {
+          "checkAnswerButton": "Check",
+          "submitAnswerButton": "Submit",
+          "showSolutionButton": "Show solution",
+          "tryAgainButton": "Retry",
+          "tipsLabel": "Show tip",
+          "scoreBarLabel": "You got :num out of :total points",
+          "tipAvailable": "Tip available",
+          "feedbackAvailable": "Feedback available",
+          "readFeedback": "Read feedback",
+          "wrongAnswer": "Wrong answer",
+          "correctAnswer": "Correct answer"
+        },
+        "confirmCheck": {
+          "header": "Finish?",
+          "body": "Are you sure you wish to finish?",
+          "cancelLabel": "Cancel",
+          "confirmLabel": "Finish"
+        },
+        "confirmRetry": {
+          "header": "Retry?",
+          "body": "Are you sure you wish to retry?",
+          "cancelLabel": "Cancel",
+          "confirmLabel": "Confirm"
+        },
+        "question": "<p> </p><p style=\"text-align:left\">ما هو الفرق بين استخدام كلمة 'النُّزُل' في الجنة وفي النار كما ورد في القرآن؟</p><p> </p>"
+      },
+      "library": "H5P.MultiChoice 1.16",
+      "metadata": {
+        "contentType": "Multiple Choice",
+        "license": "U",
+        "title": "ما هو الفرق بين استخدام كلمة 'النُّزُل' في الجنة وفي النار كما ورد في القرآن؟",
+        "authors": [],
+        "changes": [],
+        "extraTitle": "ما هو الفرق بين استخدام كلمة 'النُّزُل' في الجنة وفي النار كما ورد في القرآن؟"
+      },
+      "subContentId": "0e98cfb5-a42d-49c7-b315-71872c3ab14e"
+    },
+    {
+      "params": {
+        "media": {
+          "disableImageZooming": false
+        },
+        "answers": [
+          {
+            "correct": true,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">صحيح، اللَّفِّ والنشر هو ذكر عدة أشياء ثم أحكامها حسب الترتيب.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">ذكر عدة أشياء ثم أحكامها حسب الترتيب</p>"
+          },
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">غير صحيح، ليس له علاقة بالتكرار.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">تكرار نفس الجملة عدة مرات</p>"
+          },
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">غير صحيح، ليس المقصود التشابه في المعنى.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">استخدام كلمات متشابهة في المعنى</p>"
+          },
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">غير صحيح، اللَّفِّ والنشر ليس ذكر الحكم قبل السبب.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">ذكر الحكم قبل ذكر السبب</p>"
+          }
+        ],
+        "overallFeedback": [
+          {
+            "from": 0,
+            "to": 100
+          }
+        ],
+        "behaviour": {
+          "enableRetry": true,
+          "enableSolutionsButton": true,
+          "enableCheckButton": true,
+          "type": "single",
+          "singlePoint": true,
+          "randomAnswers": true,
+          "showSolutionsRequiresInput": true,
+          "confirmCheckDialog": false,
+          "confirmRetryDialog": false,
+          "autoCheck": true,
+          "passPercentage": 100,
+          "showScorePoints": true
+        },
+        "UI": {
+          "checkAnswerButton": "Check",
+          "submitAnswerButton": "Submit",
+          "showSolutionButton": "Show solution",
+          "tryAgainButton": "Retry",
+          "tipsLabel": "Show tip",
+          "scoreBarLabel": "You got :num out of :total points",
+          "tipAvailable": "Tip available",
+          "feedbackAvailable": "Feedback available",
+          "readFeedback": "Read feedback",
+          "wrongAnswer": "Wrong answer",
+          "correctAnswer": "Correct answer"
+        },
+        "confirmCheck": {
+          "header": "Finish?",
+          "body": "Are you sure you wish to finish?",
+          "cancelLabel": "Cancel",
+          "confirmLabel": "Finish"
+        },
+        "confirmRetry": {
+          "header": "Retry?",
+          "body": "Are you sure you wish to retry?",
+          "cancelLabel": "Cancel",
+          "confirmLabel": "Confirm"
+        },
+        "question": "<p> </p><p style=\"text-align:left\">ما هو أسلوب 'اللَّفِّ والنشر' في القرآن؟</p><p> </p>"
+      },
+      "library": "H5P.MultiChoice 1.16",
+      "metadata": {
+        "contentType": "Multiple Choice",
+        "license": "U",
+        "title": "ما هو أسلوب 'اللَّفِّ والنشر' في القرآن؟",
+        "authors": [],
+        "changes": [],
+        "extraTitle": "ما هو أسلوب 'اللَّفِّ والنشر' في القرآن؟"
+      },
+      "subContentId": "c59ccaed-e9f9-4c92-aedb-d0038140dc8f"
+    },
+    {
+      "params": {
+        "media": {
+          "disableImageZooming": false
+        },
+        "answers": [
+          {
+            "correct": true,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">صحيح، لأن درء المفسدة مقدم على جلب المنفعة.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">لأن درء المفسدة مقدم على جلب المنفعة</p>"
+          },
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">غير صحيح، ليس السبب مرتبطاً بالانتشار.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">لأن الكفر أكثر انتشاراً من الإيمان</p>"
+          },
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">غير صحيح، ليس السبب مرتبطاً بسهولة الفهم.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">لأن الكفر أسهل في الفهم من الإيمان</p>"
+          },
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">غير صحيح، الترتيب في الذكر ليس السبب.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">لأن الكفر ذكر أولاً في الآية</p>"
+          }
+        ],
+        "overallFeedback": [
+          {
+            "from": 0,
+            "to": 100
+          }
+        ],
+        "behaviour": {
+          "enableRetry": true,
+          "enableSolutionsButton": true,
+          "enableCheckButton": true,
+          "type": "single",
+          "singlePoint": true,
+          "randomAnswers": true,
+          "showSolutionsRequiresInput": true,
+          "confirmCheckDialog": false,
+          "confirmRetryDialog": false,
+          "autoCheck": true,
+          "passPercentage": 100,
+          "showScorePoints": true
+        },
+        "UI": {
+          "checkAnswerButton": "Check",
+          "submitAnswerButton": "Submit",
+          "showSolutionButton": "Show solution",
+          "tryAgainButton": "Retry",
+          "tipsLabel": "Show tip",
+          "scoreBarLabel": "You got :num out of :total points",
+          "tipAvailable": "Tip available",
+          "feedbackAvailable": "Feedback available",
+          "readFeedback": "Read feedback",
+          "wrongAnswer": "Wrong answer",
+          "correctAnswer": "Correct answer"
+        },
+        "confirmCheck": {
+          "header": "Finish?",
+          "body": "Are you sure you wish to finish?",
+          "cancelLabel": "Cancel",
+          "confirmLabel": "Finish"
+        },
+        "confirmRetry": {
+          "header": "Retry?",
+          "body": "Are you sure you wish to retry?",
+          "cancelLabel": "Cancel",
+          "confirmLabel": "Confirm"
+        },
+        "question": "<p> </p><p style=\"text-align:left\">لماذا بدأ الله تعالى بحكم الكفر قبل حكم الإيمان في سورة الكهف؟</p><p> </p>"
+      },
+      "library": "H5P.MultiChoice 1.16",
+      "metadata": {
+        "contentType": "Multiple Choice",
+        "license": "U",
+        "title": "لماذا بدأ الله تعالى بحكم الكفر قبل حكم الإيمان في سورة الكهف؟",
+        "authors": [],
+        "changes": [],
+        "extraTitle": "لماذا بدأ الله تعالى بحكم الكفر قبل حكم الإيمان في سورة الكهف؟"
+      },
+      "subContentId": "dd06eecf-82de-4f54-b458-25bdb1afea1a"
+    },
+    {
+      "params": {
+        "media": {
+          "disableImageZooming": false
+        },
+        "answers": [
+          {
+            "correct": true,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">صحيح، لأن الإيمان بلا عمل لا فائدة منه.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">لأن الإيمان بلا عمل لا فائدة منه</p>"
+          },
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">غير صحيح، العمل الصالح ليس أسهل من الإيمان.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">لأن العمل الصالح أسهل من الإيمان</p>"
+          },
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">غير صحيح، العمل الصالح مكمل للإيمان وليس أكثر أهمية.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">لأن العمل الصالح أكثر أهمية من الإيمان</p>"
+          },
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">غير صحيح، الإيمان يحتاج إلى عمل بمقتضاه.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">لأن الإيمان لا يحتاج إلى عمل</p>"
+          }
+        ],
+        "overallFeedback": [
+          {
+            "from": 0,
+            "to": 100
+          }
+        ],
+        "behaviour": {
+          "enableRetry": true,
+          "enableSolutionsButton": true,
+          "enableCheckButton": true,
+          "type": "single",
+          "singlePoint": true,
+          "randomAnswers": true,
+          "showSolutionsRequiresInput": true,
+          "confirmCheckDialog": false,
+          "confirmRetryDialog": false,
+          "autoCheck": true,
+          "passPercentage": 100,
+          "showScorePoints": true
+        },
+        "UI": {
+          "checkAnswerButton": "Check",
+          "submitAnswerButton": "Submit",
+          "showSolutionButton": "Show solution",
+          "tryAgainButton": "Retry",
+          "tipsLabel": "Show tip",
+          "scoreBarLabel": "You got :num out of :total points",
+          "tipAvailable": "Tip available",
+          "feedbackAvailable": "Feedback available",
+          "readFeedback": "Read feedback",
+          "wrongAnswer": "Wrong answer",
+          "correctAnswer": "Correct answer"
+        },
+        "confirmCheck": {
+          "header": "Finish?",
+          "body": "Are you sure you wish to finish?",
+          "cancelLabel": "Cancel",
+          "confirmLabel": "Finish"
+        },
+        "confirmRetry": {
+          "header": "Retry?",
+          "body": "Are you sure you wish to retry?",
+          "cancelLabel": "Cancel",
+          "confirmLabel": "Confirm"
+        },
+        "question": "<p> </p><p style=\"text-align:left\">ما هي الحكمة من عطف العمل الصالح على الإيمان في القرآن؟</p><p> </p>"
+      },
+      "library": "H5P.MultiChoice 1.16",
+      "metadata": {
+        "contentType": "Multiple Choice",
+        "license": "U",
+        "title": "ما هي الحكمة من عطف العمل الصالح على الإيمان في القرآن؟",
+        "authors": [],
+        "changes": [],
+        "extraTitle": "ما هي الحكمة من عطف العمل الصالح على الإيمان في القرآن؟"
+      },
+      "subContentId": "1acd8036-59c5-4e82-8e6e-c41878f95384"
+    },
+    {
+      "params": {
+        "media": {
+          "disableImageZooming": false
+        },
+        "answers": [
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">غير صحيح، هذا لا يعالج الاعتقاد الخاطئ.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">تقول له أن الإيمان كافٍ لأن الله غفور رحيم</p>"
+          },
+          {
+            "correct": true,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">صحيح، الآية تظهر أن الإيمان يجب أن يقترن بالعمل الصالح.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">تذكره بقوله تعالى 'إِنَّ الذين آمَنُواْ وَعَمِلُواْ الصالحات'</p>"
+          },
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">غير صحيح، العمل الصالح واجب بمقتضى الإيمان.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">تقول له أن العمل الصالح اختياري وليس واجباً</p>"
+          },
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">غير صحيح، الإيمان يحتاج إلى عمل ليكن كاملاً.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">تتفق معه لأن الإيمان هو الأساس</p>"
+          }
+        ],
+        "overallFeedback": [
+          {
+            "from": 0,
+            "to": 100
+          }
+        ],
+        "behaviour": {
+          "enableRetry": true,
+          "enableSolutionsButton": true,
+          "enableCheckButton": true,
+          "type": "single",
+          "singlePoint": true,
+          "randomAnswers": true,
+          "showSolutionsRequiresInput": true,
+          "confirmCheckDialog": false,
+          "confirmRetryDialog": false,
+          "autoCheck": true,
+          "passPercentage": 100,
+          "showScorePoints": true
+        },
+        "UI": {
+          "checkAnswerButton": "Check",
+          "submitAnswerButton": "Submit",
+          "showSolutionButton": "Show solution",
+          "tryAgainButton": "Retry",
+          "tipsLabel": "Show tip",
+          "scoreBarLabel": "You got :num out of :total points",
+          "tipAvailable": "Tip available",
+          "feedbackAvailable": "Feedback available",
+          "readFeedback": "Read feedback",
+          "wrongAnswer": "Wrong answer",
+          "correctAnswer": "Correct answer"
+        },
+        "confirmCheck": {
+          "header": "Finish?",
+          "body": "Are you sure you wish to finish?",
+          "cancelLabel": "Cancel",
+          "confirmLabel": "Finish"
+        },
+        "confirmRetry": {
+          "header": "Retry?",
+          "body": "Are you sure you wish to retry?",
+          "cancelLabel": "Cancel",
+          "confirmLabel": "Confirm"
+        },
+        "question": "<p> </p><p style=\"text-align:left\">إذا رأيت شخصاً يعتقد أن الإيمان بالله كافٍ دون عمل صالح، كيف ترد عليه باستخدام آيات القرآن؟</p><p> </p>"
+      },
+      "library": "H5P.MultiChoice 1.16",
+      "metadata": {
+        "contentType": "Multiple Choice",
+        "license": "U",
+        "title": "إذا رأيت شخصاً يعتقد أن الإيمان بالله كافٍ دون عمل صالح، كيف ترد عليه باستخدام آيات القرآن؟",
+        "authors": [],
+        "changes": [],
+        "extraTitle": "إذا رأيت شخصاً يعتقد أن الإيمان بالله كافٍ دون عمل صالح، كيف ترد عليه باستخدام آيات القرآن؟"
+      },
+      "subContentId": "69ae803a-2b50-46cc-af2a-89a1a269f3dc"
+    },
+    {
+      "params": {
+        "media": {
+          "disableImageZooming": false
+        },
+        "answers": [
+          {
+            "correct": true,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">صحيح، هذا تطبيق صحيح لأسلوب اللَّفِّ والنشر.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">بذكر أن الليل للراحة والنهار للعمل</p>"
+          },
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">غير صحيح، الليل والنهار ليسا متشابهين في الوظيفة.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">بذكر أن الليل والنهار متشابهان</p>"
+          },
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">غير صحيح، هذا عكس ما ورد في الآية.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">بذكر أن الليل للعمل والنهار للراحة</p>"
+          },
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">غير صحيح، الآية تذكر الفائدة منهما.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">بذكر أن الليل والنهار لا فائدة منهما</p>"
+          }
+        ],
+        "overallFeedback": [
+          {
+            "from": 0,
+            "to": 100
+          }
+        ],
+        "behaviour": {
+          "enableRetry": true,
+          "enableSolutionsButton": true,
+          "enableCheckButton": true,
+          "type": "single",
+          "singlePoint": true,
+          "randomAnswers": true,
+          "showSolutionsRequiresInput": true,
+          "confirmCheckDialog": false,
+          "confirmRetryDialog": false,
+          "autoCheck": true,
+          "passPercentage": 100,
+          "showScorePoints": true
+        },
+        "UI": {
+          "checkAnswerButton": "Check",
+          "submitAnswerButton": "Submit",
+          "showSolutionButton": "Show solution",
+          "tryAgainButton": "Retry",
+          "tipsLabel": "Show tip",
+          "scoreBarLabel": "You got :num out of :total points",
+          "tipAvailable": "Tip available",
+          "feedbackAvailable": "Feedback available",
+          "readFeedback": "Read feedback",
+          "wrongAnswer": "Wrong answer",
+          "correctAnswer": "Correct answer"
+        },
+        "confirmCheck": {
+          "header": "Finish?",
+          "body": "Are you sure you wish to finish?",
+          "cancelLabel": "Cancel",
+          "confirmLabel": "Finish"
+        },
+        "confirmRetry": {
+          "header": "Retry?",
+          "body": "Are you sure you wish to retry?",
+          "cancelLabel": "Cancel",
+          "confirmLabel": "Confirm"
+        },
+        "question": "<p> </p><p style=\"text-align:left\">كيف يمكن تطبيق مفهوم 'اللَّفِّ والنشر' في تفسير الآية 'وَمِن رَّحْمَتِهِ جَعَلَ لَكُمُ اليل والنهار لِتَسْكُنُواْ فِيهِ وَلِتَبتَغُواْ مِن فَضْلِهِ'؟</p><p> </p>"
+      },
+      "library": "H5P.MultiChoice 1.16",
+      "metadata": {
+        "contentType": "Multiple Choice",
+        "license": "U",
+        "title": "كيف يمكن تطبيق مفهوم 'اللَّفِّ والنشر' في تفسير الآية 'وَمِن رَّحْمَتِهِ جَعَلَ لَكُمُ اليل والنهار لِتَسْكُنُواْ فِيهِ وَلِتَبتَغُواْ مِن فَضْلِهِ'؟",
+        "authors": [],
+        "changes": [],
+        "extraTitle": "كيف يمكن تطبيق مفهوم 'اللَّفِّ والنشر' في تفسير الآية 'وَمِن رَّحْمَتِهِ جَعَلَ لَكُمُ اليل والنهار لِتَسْكُنُواْ فِيهِ وَلِتَبتَغُواْ مِن فَضْلِهِ'؟"
+      },
+      "subContentId": "7354597c-bbbc-4057-bef2-c4c9120f30fb"
+    }
+  ],
+  "disableBackwardsNavigation": false,
+  "randomQuestions": false,
+  "endGame": {
+    "showResultPage": true,
+    "showSolutionButton": true,
+    "showRetryButton": true,
+    "noResultMessage": "Finished",
+    "message": "Your result:",
+    "scoreBarLabel": "You got @finals out of @totals points",
+    "overallFeedback": [
+      {
+        "from": 0,
+        "to": 100
+      }
+    ],
+    "solutionButtonText": "Show solution",
+    "retryButtonText": "Retry",
+    "finishButtonText": "Finish",
+    "submitButtonText": "Submit",
+    "showAnimations": false,
+    "skippable": false,
+    "skipButtonText": "Skip video"
+  },
+  "override": {
+    "checkButton": true
+  },
+  "texts": {
+    "prevButton": "Previous question",
+    "nextButton": "Next question",
+    "finishButton": "Finish",
+    "submitButton": "Submit",
+    "textualProgress": "Question: @current of @total questions",
+    "jumpToQuestion": "Question %d of %total",
+    "questionLabel": "Question",
+    "readSpeakerProgress": "Question @current of @total",
+    "unansweredText": "Unanswered",
+    "answeredText": "Answered",
+    "currentQuestionText": "Current question",
+    "navigationLabel": "Questions"
+  },
+  "backgroundImage": {
+    "path": "../../../images/Fatiha5.png",
+    "mime": "image/png",
+    "copyright": {
+      "license": "U"
+    },
+    "width": 52,
+    "height": 52
+  },
+  "headline": null
+}

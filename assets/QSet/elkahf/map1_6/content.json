@@ -1,0 +1,869 @@
+{
+  "introPage": {
+    "showIntroPage": false,
+    "startButtonText": "Start Quiz",
+    "introduction": ""
+  },
+  "progressType": "dots",
+  "passPercentage": 50,
+  "questions": [
+    {
+      "params": {
+        "media": {
+          "disableImageZooming": false
+        },
+        "answers": [
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">هذا غير صحيح، الإسلام يعلّمنا العدل وليس القوة.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">أن الحكم يجب أن يكون دائماً لصالح الأقوى</p>"
+          },
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">هذا خطأ، فالاستدراك مقبول إذا كان الهدف الوصول إلى الحق.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">أن الاستدراك على الآخرين ممنوع في الإسلام</p>"
+          },
+          {
+            "correct": true,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">صحيح، القصة تظهر أن الهدف هو الحق، وليس من هو الأكبر أو الأصغر.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">أن الهدف هو الوصول إلى الحق والصواب، حتى لو تطلب ذلك الاستدراك من الأصغر على الأكبر</p>"
+          },
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">غير صحيح، القصة تظهر أن سليمان استدرك على داود وهذا مقبول في الإسلام.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">أن الأب دائماً على حق ولا يجوز للابن أن يعترض على حكمه</p>"
+          }
+        ],
+        "overallFeedback": [
+          {
+            "from": 0,
+            "to": 100
+          }
+        ],
+        "behaviour": {
+          "enableRetry": true,
+          "enableSolutionsButton": true,
+          "enableCheckButton": true,
+          "type": "single",
+          "singlePoint": true,
+          "randomAnswers": true,
+          "showSolutionsRequiresInput": true,
+          "confirmCheckDialog": false,
+          "confirmRetryDialog": false,
+          "autoCheck": true,
+          "passPercentage": 100,
+          "showScorePoints": true
+        },
+        "UI": {
+          "checkAnswerButton": "Check",
+          "submitAnswerButton": "Submit",
+          "showSolutionButton": "Show solution",
+          "tryAgainButton": "Retry",
+          "tipsLabel": "Show tip",
+          "scoreBarLabel": "You got :num out of :total points",
+          "tipAvailable": "Tip available",
+          "feedbackAvailable": "Feedback available",
+          "readFeedback": "Read feedback",
+          "wrongAnswer": "Wrong answer",
+          "correctAnswer": "Correct answer"
+        },
+        "confirmCheck": {
+          "header": "Finish?",
+          "body": "Are you sure you wish to finish?",
+          "cancelLabel": "Cancel",
+          "confirmLabel": "Finish"
+        },
+        "confirmRetry": {
+          "header": "Retry?",
+          "body": "Are you sure you wish to retry?",
+          "cancelLabel": "Cancel",
+          "confirmLabel": "Confirm"
+        },
+        "question": "<p> </p><p style=\"text-align:left\">ما هو الدرس الرئيسي الذي يعلمنا إياه القرآن في قصة داود وسليمان عليهما السلام؟</p><p> </p>"
+      },
+      "library": "H5P.MultiChoice 1.16",
+      "metadata": {
+        "contentType": "Multiple Choice",
+        "license": "U",
+        "title": "ما هو الدرس الرئيسي الذي يعلمنا إياه القرآن في قصة داود وسليمان عليهما السلام؟",
+        "authors": [],
+        "changes": [],
+        "extraTitle": "ما هو الدرس الرئيسي الذي يعلمنا إياه القرآن في قصة داود وسليمان عليهما السلام؟"
+      },
+      "subContentId": "74284a7a-cf63-4929-a359-c53afe33e181"
+    },
+    {
+      "params": {
+        "media": {
+          "disableImageZooming": false
+        },
+        "answers": [
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">ليس صحيحاً، فهذا الأمر له أساس قرآني وليس مجرد تقليد.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">لأنه تقليد اجتماعي لا أكثر</p>"
+          },
+          {
+            "correct": true,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">صحيح، فهو يحمينا من اتهام الكذب ويعترف بأن المستقبل بيد الله.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">لحمايتنا من اتهام الكذب إذا لم نتمكن من تحقيق ما وعدنا به</p>"
+          },
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">غير صحيح، الإسلام يشجع على التخطيط ولكن مع الاعتراف بمشيئة الله.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">لأنه يلغي الحاجة إلى التخطيط</p>"
+          },
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">هذا خطأ، قول 'إن شاء الله' لا يمنع تحقيق الأحلام بل يربطها بمشيئة الله.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">لأنه يمنعنا من تحقيق أحلامنا</p>"
+          }
+        ],
+        "overallFeedback": [
+          {
+            "from": 0,
+            "to": 100
+          }
+        ],
+        "behaviour": {
+          "enableRetry": true,
+          "enableSolutionsButton": true,
+          "enableCheckButton": true,
+          "type": "single",
+          "singlePoint": true,
+          "randomAnswers": true,
+          "showSolutionsRequiresInput": true,
+          "confirmCheckDialog": false,
+          "confirmRetryDialog": false,
+          "autoCheck": true,
+          "passPercentage": 100,
+          "showScorePoints": true
+        },
+        "UI": {
+          "checkAnswerButton": "Check",
+          "submitAnswerButton": "Submit",
+          "showSolutionButton": "Show solution",
+          "tryAgainButton": "Retry",
+          "tipsLabel": "Show tip",
+          "scoreBarLabel": "You got :num out of :total points",
+          "tipAvailable": "Tip available",
+          "feedbackAvailable": "Feedback available",
+          "readFeedback": "Read feedback",
+          "wrongAnswer": "Wrong answer",
+          "correctAnswer": "Correct answer"
+        },
+        "confirmCheck": {
+          "header": "Finish?",
+          "body": "Are you sure you wish to finish?",
+          "cancelLabel": "Cancel",
+          "confirmLabel": "Finish"
+        },
+        "confirmRetry": {
+          "header": "Retry?",
+          "body": "Are you sure you wish to retry?",
+          "cancelLabel": "Cancel",
+          "confirmLabel": "Confirm"
+        },
+        "question": "<p> </p><p style=\"text-align:left\">لماذا أمرنا الله أن نقول 'إن شاء الله' عند التخطيط للمستقبل؟</p><p> </p>"
+      },
+      "library": "H5P.MultiChoice 1.16",
+      "metadata": {
+        "contentType": "Multiple Choice",
+        "license": "U",
+        "title": "لماذا أمرنا الله أن نقول 'إن شاء الله' عند التخطيط للمستقبل؟",
+        "authors": [],
+        "changes": [],
+        "extraTitle": "لماذا أمرنا الله أن نقول 'إن شاء الله' عند التخطيط للمستقبل؟"
+      },
+      "subContentId": "cd31e84e-9449-4e52-b0b2-9dc795a2a991"
+    },
+    {
+      "params": {
+        "media": {
+          "disableImageZooming": false
+        },
+        "answers": [
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">هذا مخالف للنص القرآني الذي يؤكد على أمانة الرسول في التبليغ.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">أن الرسول صلى الله عليه وسلم كان يكتم بعض الوحي</p>"
+          },
+          {
+            "correct": true,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">صحيح، الآية تثبت أمانة الرسول في تبليغ كل الوحي دون كتمان.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">أن الرسول صلى الله عليه وسلم كان أميناً في تبليغ كل الوحي حتى ما يعاتبه فيه</p>"
+          },
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">غير صحيح، فالوحي يتعلق بالغيب الذي يطلع الله عليه رسوله.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">أن الغيب لا علاقة له بالوحي</p>"
+          },
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">هذا خطأ، الرسول لم يكن يختار ما يبلغه بل كان يبلغ كل ما أوحي إليه.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">أن الرسول صلى الله عليه وسلم كان يختار ما يبلغه من الوحي</p>"
+          }
+        ],
+        "overallFeedback": [
+          {
+            "from": 0,
+            "to": 100
+          }
+        ],
+        "behaviour": {
+          "enableRetry": true,
+          "enableSolutionsButton": true,
+          "enableCheckButton": true,
+          "type": "single",
+          "singlePoint": true,
+          "randomAnswers": true,
+          "showSolutionsRequiresInput": true,
+          "confirmCheckDialog": false,
+          "confirmRetryDialog": false,
+          "autoCheck": true,
+          "passPercentage": 100,
+          "showScorePoints": true
+        },
+        "UI": {
+          "checkAnswerButton": "Check",
+          "submitAnswerButton": "Submit",
+          "showSolutionButton": "Show solution",
+          "tryAgainButton": "Retry",
+          "tipsLabel": "Show tip",
+          "scoreBarLabel": "You got :num out of :total points",
+          "tipAvailable": "Tip available",
+          "feedbackAvailable": "Feedback available",
+          "readFeedback": "Read feedback",
+          "wrongAnswer": "Wrong answer",
+          "correctAnswer": "Correct answer"
+        },
+        "confirmCheck": {
+          "header": "Finish?",
+          "body": "Are you sure you wish to finish?",
+          "cancelLabel": "Cancel",
+          "confirmLabel": "Finish"
+        },
+        "confirmRetry": {
+          "header": "Retry?",
+          "body": "Are you sure you wish to retry?",
+          "cancelLabel": "Cancel",
+          "confirmLabel": "Confirm"
+        },
+        "question": "<p> </p><p style=\"text-align:left\">ما الذي يمكن استنتاجه من قول الله تعالى: 'وَمَا هُوَ عَلَى الغيب بِضَنِينٍ'؟</p><p> </p>"
+      },
+      "library": "H5P.MultiChoice 1.16",
+      "metadata": {
+        "contentType": "Multiple Choice",
+        "license": "U",
+        "title": "ما الذي يمكن استنتاجه من قول الله تعالى: 'وَمَا هُوَ عَلَى الغيب بِضَنِينٍ'؟",
+        "authors": [],
+        "changes": [],
+        "extraTitle": "ما الذي يمكن استنتاجه من قول الله تعالى: 'وَمَا هُوَ عَلَى الغيب بِضَنِينٍ'؟"
+      },
+      "subContentId": "2c41ea05-0992-4d6d-9777-50777c06ebd8"
+    },
+    {
+      "params": {
+        "media": {
+          "disableImageZooming": false
+        },
+        "answers": [
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">غير صحيح، سليمان لم يقبل الحكم دون تعليق بل استدرك عليه.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">قبل الحكم دون أي تعليق</p>"
+          },
+          {
+            "correct": true,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">صحيح، سليمان استدرك على الحكم واقترح حلاً يحقق العدل للطرفين.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">استدرك على الحكم واقترح حلاً أكثر عدلاً</p>"
+          },
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">هذا خطأ، سليمان لم يرفض الحكم بل قدم حلاً بديلاً.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">رفض الحكم تماماً دون تقديم بديل</p>"
+          },
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">غير صحيح، سليمان لم يتهم داود بالخطأ بل قدم حلاً أفضل.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">اتهم داود بالخطأ علناً</p>"
+          }
+        ],
+        "overallFeedback": [
+          {
+            "from": 0,
+            "to": 100
+          }
+        ],
+        "behaviour": {
+          "enableRetry": true,
+          "enableSolutionsButton": true,
+          "enableCheckButton": true,
+          "type": "single",
+          "singlePoint": true,
+          "randomAnswers": true,
+          "showSolutionsRequiresInput": true,
+          "confirmCheckDialog": false,
+          "confirmRetryDialog": false,
+          "autoCheck": true,
+          "passPercentage": 100,
+          "showScorePoints": true
+        },
+        "UI": {
+          "checkAnswerButton": "Check",
+          "submitAnswerButton": "Submit",
+          "showSolutionButton": "Show solution",
+          "tryAgainButton": "Retry",
+          "tipsLabel": "Show tip",
+          "scoreBarLabel": "You got :num out of :total points",
+          "tipAvailable": "Tip available",
+          "feedbackAvailable": "Feedback available",
+          "readFeedback": "Read feedback",
+          "wrongAnswer": "Wrong answer",
+          "correctAnswer": "Correct answer"
+        },
+        "confirmCheck": {
+          "header": "Finish?",
+          "body": "Are you sure you wish to finish?",
+          "cancelLabel": "Cancel",
+          "confirmLabel": "Finish"
+        },
+        "confirmRetry": {
+          "header": "Retry?",
+          "body": "Are you sure you wish to retry?",
+          "cancelLabel": "Cancel",
+          "confirmLabel": "Confirm"
+        },
+        "question": "<p> </p><p style=\"text-align:left\">كيف تعامل سليمان عليه السلام مع حكم داود عليه السلام في قصة الحرث؟</p><p> </p>"
+      },
+      "library": "H5P.MultiChoice 1.16",
+      "metadata": {
+        "contentType": "Multiple Choice",
+        "license": "U",
+        "title": "كيف تعامل سليمان عليه السلام مع حكم داود عليه السلام في قصة الحرث؟",
+        "authors": [],
+        "changes": [],
+        "extraTitle": "كيف تعامل سليمان عليه السلام مع حكم داود عليه السلام في قصة الحرث؟"
+      },
+      "subContentId": "98d4514e-6260-485b-93df-f3fca7f8a7ea"
+    },
+    {
+      "params": {
+        "media": {
+          "disableImageZooming": false
+        },
+        "answers": [
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">غير صحيح، المغزى ليس تأكيد أن الأبناء دائماً على حق.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">لتأكيد أن الأبناء دائماً على حق</p>"
+          },
+          {
+            "correct": true,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">صحيح، القصة تظهر أن الاستدراك مقبول إذا كان الهدف هو الحق.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">لإظهار أن الاستدراك مقبول إذا كان الهدف الوصول إلى الحق</p>"
+          },
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">هذا خطأ، القصة لا تهدف إلى إثبات خطأ داود بل إلى إظهار أدب الاستدراك.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">لإثبات أن داود كان مخطئاً في أحكامه</p>"
+          },
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">غير صحيح، القصة لا تحث على عدم الاعتراض بل على العكس.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">لتعليم الناس أن لا يعترضوا على حكامهم</p>"
+          }
+        ],
+        "overallFeedback": [
+          {
+            "from": 0,
+            "to": 100
+          }
+        ],
+        "behaviour": {
+          "enableRetry": true,
+          "enableSolutionsButton": true,
+          "enableCheckButton": true,
+          "type": "single",
+          "singlePoint": true,
+          "randomAnswers": true,
+          "showSolutionsRequiresInput": true,
+          "confirmCheckDialog": false,
+          "confirmRetryDialog": false,
+          "autoCheck": true,
+          "passPercentage": 100,
+          "showScorePoints": true
+        },
+        "UI": {
+          "checkAnswerButton": "Check",
+          "submitAnswerButton": "Submit",
+          "showSolutionButton": "Show solution",
+          "tryAgainButton": "Retry",
+          "tipsLabel": "Show tip",
+          "scoreBarLabel": "You got :num out of :total points",
+          "tipAvailable": "Tip available",
+          "feedbackAvailable": "Feedback available",
+          "readFeedback": "Read feedback",
+          "wrongAnswer": "Wrong answer",
+          "correctAnswer": "Correct answer"
+        },
+        "confirmCheck": {
+          "header": "Finish?",
+          "body": "Are you sure you wish to finish?",
+          "cancelLabel": "Cancel",
+          "confirmLabel": "Finish"
+        },
+        "confirmRetry": {
+          "header": "Retry?",
+          "body": "Are you sure you wish to retry?",
+          "cancelLabel": "Cancel",
+          "confirmLabel": "Confirm"
+        },
+        "question": "<p> </p><p style=\"text-align:left\">ما هو المغزى من ذكر القرآن لاستدراك سليمان على داود عليهما السلام؟</p><p> </p>"
+      },
+      "library": "H5P.MultiChoice 1.16",
+      "metadata": {
+        "contentType": "Multiple Choice",
+        "license": "U",
+        "title": "ما هو المغزى من ذكر القرآن لاستدراك سليمان على داود عليهما السلام؟",
+        "authors": [],
+        "changes": [],
+        "extraTitle": "ما هو المغزى من ذكر القرآن لاستدراك سليمان على داود عليهما السلام؟"
+      },
+      "subContentId": "8d962bcd-8b73-4b94-9487-a07c72bc3ed0"
+    },
+    {
+      "params": {
+        "media": {
+          "disableImageZooming": false
+        },
+        "answers": [
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">هذا خطأ، الإسلام يشجع على التخطيط ولكن مع الاعتراف بمشيئة الله.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">بعدم التخطيط للمستقبل مطلقاً</p>"
+          },
+          {
+            "correct": true,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">صحيح، التخطيط مهم ولكن يجب أن يقترن بالاعتراف بمشيئة الله.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">بالربط بين التخطيط والمشيئة الإلهية</p>"
+          },
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">غير صحيح، 'إن شاء الله' لا تعني التوقف عن السعي بل السعي مع التوكل على الله.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">بالتوقف عن تحقيق الأحلام بسبب الخوف من الفشل</p>"
+          },
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">هذا غير صحيح، 'إن شاء الله' يجب أن تقال بتفكير وإيمان بمشيئة الله.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">باعتبارها مجرد عبارة تقال دون تفكير</p>"
+          }
+        ],
+        "overallFeedback": [
+          {
+            "from": 0,
+            "to": 100
+          }
+        ],
+        "behaviour": {
+          "enableRetry": true,
+          "enableSolutionsButton": true,
+          "enableCheckButton": true,
+          "type": "single",
+          "singlePoint": true,
+          "randomAnswers": true,
+          "showSolutionsRequiresInput": true,
+          "confirmCheckDialog": false,
+          "confirmRetryDialog": false,
+          "autoCheck": true,
+          "passPercentage": 100,
+          "showScorePoints": true
+        },
+        "UI": {
+          "checkAnswerButton": "Check",
+          "submitAnswerButton": "Submit",
+          "showSolutionButton": "Show solution",
+          "tryAgainButton": "Retry",
+          "tipsLabel": "Show tip",
+          "scoreBarLabel": "You got :num out of :total points",
+          "tipAvailable": "Tip available",
+          "feedbackAvailable": "Feedback available",
+          "readFeedback": "Read feedback",
+          "wrongAnswer": "Wrong answer",
+          "correctAnswer": "Correct answer"
+        },
+        "confirmCheck": {
+          "header": "Finish?",
+          "body": "Are you sure you wish to finish?",
+          "cancelLabel": "Cancel",
+          "confirmLabel": "Finish"
+        },
+        "confirmRetry": {
+          "header": "Retry?",
+          "body": "Are you sure you wish to retry?",
+          "cancelLabel": "Cancel",
+          "confirmLabel": "Confirm"
+        },
+        "question": "<p> </p><p style=\"text-align:left\">كيف يمكن تطبيق درس 'إن شاء الله' في حياتنا اليومية؟</p><p> </p>"
+      },
+      "library": "H5P.MultiChoice 1.16",
+      "metadata": {
+        "contentType": "Multiple Choice",
+        "license": "U",
+        "title": "كيف يمكن تطبيق درس 'إن شاء الله' في حياتنا اليومية؟",
+        "authors": [],
+        "changes": [],
+        "extraTitle": "كيف يمكن تطبيق درس 'إن شاء الله' في حياتنا اليومية؟"
+      },
+      "subContentId": "3993135e-2c81-4148-b08a-1fc3b480bcb0"
+    },
+    {
+      "params": {
+        "media": {
+          "disableImageZooming": false
+        },
+        "answers": [
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">غير صحيح، تجاهل الخطأ ليس حلاً وهو مخالف لدرس القصة.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">أتجاهل الخطأ لأن الرئيس دائماً على حق</p>"
+          },
+          {
+            "correct": true,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">صحيح، هذا يتوافق مع أدب الاستدراك الذي تعلمناه من القصة.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">أصحح الخطأ بطريقة محترمة وهادئة، مع تقديم الحل البديل</p>"
+          },
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">هذا خطأ، الانتقاد العلني دون أدب ليس من تعاليم الإسلام.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">أوجه انتقاداً علنياً لرئيسي دون تقديم حلول</p>"
+          },
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">غير صحيح، الهروب من الموقف ليس حلاً ويعكس عدم فهم لدرس القصة.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">أترك العمل لأني لا أستطيع التعامل مع الأخطاء</p>"
+          }
+        ],
+        "overallFeedback": [
+          {
+            "from": 0,
+            "to": 100
+          }
+        ],
+        "behaviour": {
+          "enableRetry": true,
+          "enableSolutionsButton": true,
+          "enableCheckButton": true,
+          "type": "single",
+          "singlePoint": true,
+          "randomAnswers": true,
+          "showSolutionsRequiresInput": true,
+          "confirmCheckDialog": false,
+          "confirmRetryDialog": false,
+          "autoCheck": true,
+          "passPercentage": 100,
+          "showScorePoints": true
+        },
+        "UI": {
+          "checkAnswerButton": "Check",
+          "submitAnswerButton": "Submit",
+          "showSolutionButton": "Show solution",
+          "tryAgainButton": "Retry",
+          "tipsLabel": "Show tip",
+          "scoreBarLabel": "You got :num out of :total points",
+          "tipAvailable": "Tip available",
+          "feedbackAvailable": "Feedback available",
+          "readFeedback": "Read feedback",
+          "wrongAnswer": "Wrong answer",
+          "correctAnswer": "Correct answer"
+        },
+        "confirmCheck": {
+          "header": "Finish?",
+          "body": "Are you sure you wish to finish?",
+          "cancelLabel": "Cancel",
+          "confirmLabel": "Finish"
+        },
+        "confirmRetry": {
+          "header": "Retry?",
+          "body": "Are you sure you wish to retry?",
+          "cancelLabel": "Cancel",
+          "confirmLabel": "Confirm"
+        },
+        "question": "<p> </p><p style=\"text-align:left\">إذا كنت في موقف حيث يجب أن تصحح خطأً صدر من رئيسك في العمل، كيف تتصرف بناءً على درس قصة داود وسليمان؟</p><p> </p>"
+      },
+      "library": "H5P.MultiChoice 1.16",
+      "metadata": {
+        "contentType": "Multiple Choice",
+        "license": "U",
+        "title": "إذا كنت في موقف حيث يجب أن تصحح خطأً صدر من رئيسك في العمل، كيف تتصرف بناءً على درس قصة داود وسليمان؟",
+        "authors": [],
+        "changes": [],
+        "extraTitle": "إذا كنت في موقف حيث يجب أن تصحح خطأً صدر من رئيسك في العمل، كيف تتصرف بناءً على درس قصة داود وسليمان؟"
+      },
+      "subContentId": "54bfd49c-fafb-447c-b892-22cba7366514"
+    },
+    {
+      "params": {
+        "media": {
+          "disableImageZooming": false
+        },
+        "answers": [
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">هذا خطأ، الإسلام يشجع على التخطيط مع التوكل على الله.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">بعدم التخطيط للرحلة مطلقاً</p>"
+          },
+          {
+            "correct": true,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">صحيح، هذا يجمع بين السعي البشري والتوكل على الله.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">بالتخطيط الدقيق للرحلة مع قول 'إن شاء الله' عند الحديث عنها</p>"
+          },
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">غير صحيح، الخوف من الفشل ليس سبباً للإلغاء بل يجب التوكل على الله.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">بالتخطيط للرحلة ولكن إلغائها خوفاً من الفشل</p>"
+          },
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">هذا غير صحيح، 'إن شاء الله' تعبير عن الاعتراف بمشيئة الله والتوكل عليه.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">باعتبار 'إن شاء الله' مجرد كلمات لا تأثير لها</p>"
+          }
+        ],
+        "overallFeedback": [
+          {
+            "from": 0,
+            "to": 100
+          }
+        ],
+        "behaviour": {
+          "enableRetry": true,
+          "enableSolutionsButton": true,
+          "enableCheckButton": true,
+          "type": "single",
+          "singlePoint": true,
+          "randomAnswers": true,
+          "showSolutionsRequiresInput": true,
+          "confirmCheckDialog": false,
+          "confirmRetryDialog": false,
+          "autoCheck": true,
+          "passPercentage": 100,
+          "showScorePoints": true
+        },
+        "UI": {
+          "checkAnswerButton": "Check",
+          "submitAnswerButton": "Submit",
+          "showSolutionButton": "Show solution",
+          "tryAgainButton": "Retry",
+          "tipsLabel": "Show tip",
+          "scoreBarLabel": "You got :num out of :total points",
+          "tipAvailable": "Tip available",
+          "feedbackAvailable": "Feedback available",
+          "readFeedback": "Read feedback",
+          "wrongAnswer": "Wrong answer",
+          "correctAnswer": "Correct answer"
+        },
+        "confirmCheck": {
+          "header": "Finish?",
+          "body": "Are you sure you wish to finish?",
+          "cancelLabel": "Cancel",
+          "confirmLabel": "Finish"
+        },
+        "confirmRetry": {
+          "header": "Retry?",
+          "body": "Are you sure you wish to retry?",
+          "cancelLabel": "Cancel",
+          "confirmLabel": "Confirm"
+        },
+        "question": "<p> </p><p style=\"text-align:left\">في حالة التخطيط لرحلة مهمة، كيف تطبق مبدأ 'إن شاء الله'؟</p><p> </p>"
+      },
+      "library": "H5P.MultiChoice 1.16",
+      "metadata": {
+        "contentType": "Multiple Choice",
+        "license": "U",
+        "title": "في حالة التخطيط لرحلة مهمة، كيف تطبق مبدأ 'إن شاء الله'؟",
+        "authors": [],
+        "changes": [],
+        "extraTitle": "في حالة التخطيط لرحلة مهمة، كيف تطبق مبدأ 'إن شاء الله'؟"
+      },
+      "subContentId": "e241b632-75b3-4a83-809e-29585ac26181"
+    }
+  ],
+  "disableBackwardsNavigation": false,
+  "randomQuestions": false,
+  "endGame": {
+    "showResultPage": true,
+    "showSolutionButton": true,
+    "showRetryButton": true,
+    "noResultMessage": "Finished",
+    "message": "Your result:",
+    "scoreBarLabel": "You got @finals out of @totals points",
+    "overallFeedback": [
+      {
+        "from": 0,
+        "to": 100
+      }
+    ],
+    "solutionButtonText": "Show solution",
+    "retryButtonText": "Retry",
+    "finishButtonText": "Finish",
+    "submitButtonText": "Submit",
+    "showAnimations": false,
+    "skippable": false,
+    "skipButtonText": "Skip video"
+  },
+  "override": {
+    "checkButton": true
+  },
+  "texts": {
+    "prevButton": "Previous question",
+    "nextButton": "Next question",
+    "finishButton": "Finish",
+    "submitButton": "Submit",
+    "textualProgress": "Question: @current of @total questions",
+    "jumpToQuestion": "Question %d of %total",
+    "questionLabel": "Question",
+    "readSpeakerProgress": "Question @current of @total",
+    "unansweredText": "Unanswered",
+    "answeredText": "Answered",
+    "currentQuestionText": "Current question",
+    "navigationLabel": "Questions"
+  },
+  "backgroundImage": {
+    "path": "../../../images/Fatiha5.png",
+    "mime": "image/png",
+    "copyright": {
+      "license": "U"
+    },
+    "width": 52,
+    "height": 52
+  },
+  "headline": null
+}

@@ -1,0 +1,869 @@
+{
+  "introPage": {
+    "showIntroPage": false,
+    "startButtonText": "Start Quiz",
+    "introduction": ""
+  },
+  "progressType": "dots",
+  "passPercentage": 50,
+  "questions": [
+    {
+      "params": {
+        "media": {
+          "disableImageZooming": false
+        },
+        "answers": [
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">هذا غير صحيح، لأن سدر الجنة مخضود لا شوك فيه على عكس سدر الدنيا.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">سدر الجنة له شوك بينما سدر الدنيا لا شوك فيه</p>"
+          },
+          {
+            "correct": true,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">صحيح، هذا ما يميز سدر الجنة عن سدر الدنيا كما ورد في القرآن الكريم.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">سدر الجنة مخضود لا شوك فيه بينما سدر الدنيا له شوك</p>"
+          },
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">غير صحيح، هناك فرق واضح بينهما كما ذكر في القرآن.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">لا يوجد فرق بين سدر الجنة وسدر الدنيا</p>"
+          },
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">لم يرد ذكر حجم السدر في الآيات، الفرق كان في وجود الشوك.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">سدر الجنة أكبر حجماً من سدر الدنيا</p>"
+          }
+        ],
+        "overallFeedback": [
+          {
+            "from": 0,
+            "to": 100
+          }
+        ],
+        "behaviour": {
+          "enableRetry": true,
+          "enableSolutionsButton": true,
+          "enableCheckButton": true,
+          "type": "single",
+          "singlePoint": true,
+          "randomAnswers": true,
+          "showSolutionsRequiresInput": true,
+          "confirmCheckDialog": false,
+          "confirmRetryDialog": false,
+          "autoCheck": true,
+          "passPercentage": 100,
+          "showScorePoints": true
+        },
+        "UI": {
+          "checkAnswerButton": "Check",
+          "submitAnswerButton": "Submit",
+          "showSolutionButton": "Show solution",
+          "tryAgainButton": "Retry",
+          "tipsLabel": "Show tip",
+          "scoreBarLabel": "You got :num out of :total points",
+          "tipAvailable": "Tip available",
+          "feedbackAvailable": "Feedback available",
+          "readFeedback": "Read feedback",
+          "wrongAnswer": "Wrong answer",
+          "correctAnswer": "Correct answer"
+        },
+        "confirmCheck": {
+          "header": "Finish?",
+          "body": "Are you sure you wish to finish?",
+          "cancelLabel": "Cancel",
+          "confirmLabel": "Finish"
+        },
+        "confirmRetry": {
+          "header": "Retry?",
+          "body": "Are you sure you wish to retry?",
+          "cancelLabel": "Cancel",
+          "confirmLabel": "Confirm"
+        },
+        "question": "<p> </p><p style=\"text-align:left\">ما هو الفرق بين سدر الجنة وسدر الدنيا كما ورد في القرآن الكريم؟</p><p> </p>"
+      },
+      "library": "H5P.MultiChoice 1.16",
+      "metadata": {
+        "contentType": "Multiple Choice",
+        "license": "U",
+        "title": "ما هو الفرق بين سدر الجنة وسدر الدنيا كما ورد في القرآن الكريم؟",
+        "authors": [],
+        "changes": [],
+        "extraTitle": "ما هو الفرق بين سدر الجنة وسدر الدنيا كما ورد في القرآن الكريم؟"
+      },
+      "subContentId": "c4caceff-07f9-4a77-b28a-6f155608ab16"
+    },
+    {
+      "params": {
+        "media": {
+          "disableImageZooming": false
+        },
+        "answers": [
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">غير صحيح، العسل في الجنة مصفى كما ذكر في القرآن.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">عسل غير مصفى</p>"
+          },
+          {
+            "correct": true,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">صحيح، العسل في الجنة مصفى ولا يشوبه أي شوائب.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">عسل مصفى</p>"
+          },
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">لم يرد ذكر هذا في الآيات.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">عسل ممزوج بالحليب</p>"
+          },
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">لم يتم التطرق إلى لون العسل في الآيات.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">عسل ذو لون مختلف</p>"
+          }
+        ],
+        "overallFeedback": [
+          {
+            "from": 0,
+            "to": 100
+          }
+        ],
+        "behaviour": {
+          "enableRetry": true,
+          "enableSolutionsButton": true,
+          "enableCheckButton": true,
+          "type": "single",
+          "singlePoint": true,
+          "randomAnswers": true,
+          "showSolutionsRequiresInput": true,
+          "confirmCheckDialog": false,
+          "confirmRetryDialog": false,
+          "autoCheck": true,
+          "passPercentage": 100,
+          "showScorePoints": true
+        },
+        "UI": {
+          "checkAnswerButton": "Check",
+          "submitAnswerButton": "Submit",
+          "showSolutionButton": "Show solution",
+          "tryAgainButton": "Retry",
+          "tipsLabel": "Show tip",
+          "scoreBarLabel": "You got :num out of :total points",
+          "tipAvailable": "Tip available",
+          "feedbackAvailable": "Feedback available",
+          "readFeedback": "Read feedback",
+          "wrongAnswer": "Wrong answer",
+          "correctAnswer": "Correct answer"
+        },
+        "confirmCheck": {
+          "header": "Finish?",
+          "body": "Are you sure you wish to finish?",
+          "cancelLabel": "Cancel",
+          "confirmLabel": "Finish"
+        },
+        "confirmRetry": {
+          "header": "Retry?",
+          "body": "Are you sure you wish to retry?",
+          "cancelLabel": "Cancel",
+          "confirmLabel": "Confirm"
+        },
+        "question": "<p> </p><p style=\"text-align:left\">ما هي صفة العسل في الجنة كما ذكر في القرآن الكريم؟</p><p> </p>"
+      },
+      "library": "H5P.MultiChoice 1.16",
+      "metadata": {
+        "contentType": "Multiple Choice",
+        "license": "U",
+        "title": "ما هي صفة العسل في الجنة كما ذكر في القرآن الكريم؟",
+        "authors": [],
+        "changes": [],
+        "extraTitle": "ما هي صفة العسل في الجنة كما ذكر في القرآن الكريم؟"
+      },
+      "subContentId": "cec60b32-1306-4fab-a2e5-3a8836f6f169"
+    },
+    {
+      "params": {
+        "media": {
+          "disableImageZooming": false
+        },
+        "answers": [
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">هذا جزء من الدلالة، ولكن هناك أكثر من ذلك.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">لإظهار كرم الله تعالى ونعمه التي لا تحصى</p>"
+          },
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">هذا أيضاً جزء من الدلالة، ولكن ليس الوحيد.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">للدلالة على أن الماء في الجنة يأتي من مصادر مختلفة</p>"
+          },
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">هذا صحيح، ولكن هناك دلالات أخرى.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">لتوضيح أن أنهار الجنة تجري تحت القصور والأشجار</p>"
+          },
+          {
+            "correct": true,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">صحيح، جميع الخيارات السابقة تمثل دلالات من تكرار ذكر أنهار الجنة.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">جميع ما ذكر</p>"
+          }
+        ],
+        "overallFeedback": [
+          {
+            "from": 0,
+            "to": 100
+          }
+        ],
+        "behaviour": {
+          "enableRetry": true,
+          "enableSolutionsButton": true,
+          "enableCheckButton": true,
+          "type": "single",
+          "singlePoint": true,
+          "randomAnswers": true,
+          "showSolutionsRequiresInput": true,
+          "confirmCheckDialog": false,
+          "confirmRetryDialog": false,
+          "autoCheck": true,
+          "passPercentage": 100,
+          "showScorePoints": true
+        },
+        "UI": {
+          "checkAnswerButton": "Check",
+          "submitAnswerButton": "Submit",
+          "showSolutionButton": "Show solution",
+          "tryAgainButton": "Retry",
+          "tipsLabel": "Show tip",
+          "scoreBarLabel": "You got :num out of :total points",
+          "tipAvailable": "Tip available",
+          "feedbackAvailable": "Feedback available",
+          "readFeedback": "Read feedback",
+          "wrongAnswer": "Wrong answer",
+          "correctAnswer": "Correct answer"
+        },
+        "confirmCheck": {
+          "header": "Finish?",
+          "body": "Are you sure you wish to finish?",
+          "cancelLabel": "Cancel",
+          "confirmLabel": "Finish"
+        },
+        "confirmRetry": {
+          "header": "Retry?",
+          "body": "Are you sure you wish to retry?",
+          "cancelLabel": "Cancel",
+          "confirmLabel": "Confirm"
+        },
+        "question": "<p> </p><p style=\"text-align:left\">ما الدلالة من تكرار ذكر أنهار الجنة في القرآن الكريم بصيغ مختلفة؟</p><p> </p>"
+      },
+      "library": "H5P.MultiChoice 1.16",
+      "metadata": {
+        "contentType": "Multiple Choice",
+        "license": "U",
+        "title": "ما الدلالة من تكرار ذكر أنهار الجنة في القرآن الكريم بصيغ مختلفة؟",
+        "authors": [],
+        "changes": [],
+        "extraTitle": "ما الدلالة من تكرار ذكر أنهار الجنة في القرآن الكريم بصيغ مختلفة؟"
+      },
+      "subContentId": "ed05d124-6859-456d-810a-2178e0b2c1c5"
+    },
+    {
+      "params": {
+        "media": {
+          "disableImageZooming": false
+        },
+        "answers": [
+          {
+            "correct": true,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">صحيح، 'عدن' تعني الإقامة الدائمة التي لا تنتهي.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">لأنها مكان للإقامة الدائمة التي لا تنتهي</p>"
+          },
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">هذا قد يكون صحيحاً ولكن ليس هو السبب في تسميتها بـ'جنات عدن'.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">لأنها تحتوي على أنواع مختلفة من الفواكه</p>"
+          },
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">لم يرد هذا في النص.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">لأنها تقع في مكان مرتفع</p>"
+          },
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">غير صحيح، الجنة للمؤمنين جميعاً وليس للأنبياء فقط.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">لأنها مخصصة للأنبياء فقط</p>"
+          }
+        ],
+        "overallFeedback": [
+          {
+            "from": 0,
+            "to": 100
+          }
+        ],
+        "behaviour": {
+          "enableRetry": true,
+          "enableSolutionsButton": true,
+          "enableCheckButton": true,
+          "type": "single",
+          "singlePoint": true,
+          "randomAnswers": true,
+          "showSolutionsRequiresInput": true,
+          "confirmCheckDialog": false,
+          "confirmRetryDialog": false,
+          "autoCheck": true,
+          "passPercentage": 100,
+          "showScorePoints": true
+        },
+        "UI": {
+          "checkAnswerButton": "Check",
+          "submitAnswerButton": "Submit",
+          "showSolutionButton": "Show solution",
+          "tryAgainButton": "Retry",
+          "tipsLabel": "Show tip",
+          "scoreBarLabel": "You got :num out of :total points",
+          "tipAvailable": "Tip available",
+          "feedbackAvailable": "Feedback available",
+          "readFeedback": "Read feedback",
+          "wrongAnswer": "Wrong answer",
+          "correctAnswer": "Correct answer"
+        },
+        "confirmCheck": {
+          "header": "Finish?",
+          "body": "Are you sure you wish to finish?",
+          "cancelLabel": "Cancel",
+          "confirmLabel": "Finish"
+        },
+        "confirmRetry": {
+          "header": "Retry?",
+          "body": "Are you sure you wish to retry?",
+          "cancelLabel": "Cancel",
+          "confirmLabel": "Confirm"
+        },
+        "question": "<p> </p><p style=\"text-align:left\">لماذا وصف الله تعالى الجنة بـ'جنات عدن'؟</p><p> </p>"
+      },
+      "library": "H5P.MultiChoice 1.16",
+      "metadata": {
+        "contentType": "Multiple Choice",
+        "license": "U",
+        "title": "لماذا وصف الله تعالى الجنة بـ'جنات عدن'؟",
+        "authors": [],
+        "changes": [],
+        "extraTitle": "لماذا وصف الله تعالى الجنة بـ'جنات عدن'؟"
+      },
+      "subContentId": "1ecb475b-d7f4-43ae-a75a-c06da1d736b0"
+    },
+    {
+      "params": {
+        "media": {
+          "disableImageZooming": false
+        },
+        "answers": [
+          {
+            "correct": true,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">صحيح، هذا ما يمكن استنباطه من الآيات كحل لأزمة الإسكان وحماية الرقعة الزراعية.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">إمكانية بناء المساكن على المسطحات المائية لحماية الأراضي الزراعية</p>"
+          },
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">غير صحيح، النص لم يقتصر البناء على الصحراء فقط.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">ضرورة بناء المدن في الصحراء فقط</p>"
+          },
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">غير صحيح، النص يشير إلى العكس.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">عدم جواز البناء بالقرب من الأنهار</p>"
+          },
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">هذا ذكر في النص ولكن ليس كإشارة لطيفة من آيات أنهار الجنة.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">ضرورة تخصيص مساحات كبيرة للحدائق في كل منزل</p>"
+          }
+        ],
+        "overallFeedback": [
+          {
+            "from": 0,
+            "to": 100
+          }
+        ],
+        "behaviour": {
+          "enableRetry": true,
+          "enableSolutionsButton": true,
+          "enableCheckButton": true,
+          "type": "single",
+          "singlePoint": true,
+          "randomAnswers": true,
+          "showSolutionsRequiresInput": true,
+          "confirmCheckDialog": false,
+          "confirmRetryDialog": false,
+          "autoCheck": true,
+          "passPercentage": 100,
+          "showScorePoints": true
+        },
+        "UI": {
+          "checkAnswerButton": "Check",
+          "submitAnswerButton": "Submit",
+          "showSolutionButton": "Show solution",
+          "tryAgainButton": "Retry",
+          "tipsLabel": "Show tip",
+          "scoreBarLabel": "You got :num out of :total points",
+          "tipAvailable": "Tip available",
+          "feedbackAvailable": "Feedback available",
+          "readFeedback": "Read feedback",
+          "wrongAnswer": "Wrong answer",
+          "correctAnswer": "Correct answer"
+        },
+        "confirmCheck": {
+          "header": "Finish?",
+          "body": "Are you sure you wish to finish?",
+          "cancelLabel": "Cancel",
+          "confirmLabel": "Finish"
+        },
+        "confirmRetry": {
+          "header": "Retry?",
+          "body": "Are you sure you wish to retry?",
+          "cancelLabel": "Cancel",
+          "confirmLabel": "Confirm"
+        },
+        "question": "<p> </p><p style=\"text-align:left\">ما هي الإشارة اللطيفة التي يمكن استنباطها من آيات أنهار الجنة فيما يتعلق بالعمران؟</p><p> </p>"
+      },
+      "library": "H5P.MultiChoice 1.16",
+      "metadata": {
+        "contentType": "Multiple Choice",
+        "license": "U",
+        "title": "ما هي الإشارة اللطيفة التي يمكن استنباطها من آيات أنهار الجنة فيما يتعلق بالعمران؟",
+        "authors": [],
+        "changes": [],
+        "extraTitle": "ما هي الإشارة اللطيفة التي يمكن استنباطها من آيات أنهار الجنة فيما يتعلق بالعمران؟"
+      },
+      "subContentId": "b1f1ed60-eb5d-42b3-be17-a50428fc2d01"
+    },
+    {
+      "params": {
+        "media": {
+          "disableImageZooming": false
+        },
+        "answers": [
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">غير صحيح، العكس هو الصحيح.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">'يُحَلَّوْنَ' للضروريات و'يَلْبَسُونَ' للكماليات</p>"
+          },
+          {
+            "correct": true,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">صحيح، 'يُحَلَّوْنَ' تشير إلى الزينة والكماليات بينما 'يَلْبَسُونَ' تشير إلى الضروريات.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">'يُحَلَّوْنَ' للكماليات و'يَلْبَسُونَ' للضروريات</p>"
+          },
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">غير صحيح، هناك فرق بينهما.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">لا فرق بينهما</p>"
+          },
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">غير صحيح، 'يُحَلَّوْنَ' للحلي و'يَلْبَسُونَ' للملابس.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">'يُحَلَّوْنَ' للملابس و'يَلْبَسُونَ' للحلي</p>"
+          }
+        ],
+        "overallFeedback": [
+          {
+            "from": 0,
+            "to": 100
+          }
+        ],
+        "behaviour": {
+          "enableRetry": true,
+          "enableSolutionsButton": true,
+          "enableCheckButton": true,
+          "type": "single",
+          "singlePoint": true,
+          "randomAnswers": true,
+          "showSolutionsRequiresInput": true,
+          "confirmCheckDialog": false,
+          "confirmRetryDialog": false,
+          "autoCheck": true,
+          "passPercentage": 100,
+          "showScorePoints": true
+        },
+        "UI": {
+          "checkAnswerButton": "Check",
+          "submitAnswerButton": "Submit",
+          "showSolutionButton": "Show solution",
+          "tryAgainButton": "Retry",
+          "tipsLabel": "Show tip",
+          "scoreBarLabel": "You got :num out of :total points",
+          "tipAvailable": "Tip available",
+          "feedbackAvailable": "Feedback available",
+          "readFeedback": "Read feedback",
+          "wrongAnswer": "Wrong answer",
+          "correctAnswer": "Correct answer"
+        },
+        "confirmCheck": {
+          "header": "Finish?",
+          "body": "Are you sure you wish to finish?",
+          "cancelLabel": "Cancel",
+          "confirmLabel": "Finish"
+        },
+        "confirmRetry": {
+          "header": "Retry?",
+          "body": "Are you sure you wish to retry?",
+          "cancelLabel": "Cancel",
+          "confirmLabel": "Confirm"
+        },
+        "question": "<p> </p><p style=\"text-align:left\">ما الفرق بين 'يُحَلَّوْنَ' و'يَلْبَسُونَ' في سياق نعيم الجنة؟</p><p> </p>"
+      },
+      "library": "H5P.MultiChoice 1.16",
+      "metadata": {
+        "contentType": "Multiple Choice",
+        "license": "U",
+        "title": "ما الفرق بين 'يُحَلَّوْنَ' و'يَلْبَسُونَ' في سياق نعيم الجنة؟",
+        "authors": [],
+        "changes": [],
+        "extraTitle": "ما الفرق بين 'يُحَلَّوْنَ' و'يَلْبَسُونَ' في سياق نعيم الجنة؟"
+      },
+      "subContentId": "2ff9bddd-c89c-40e3-b7dd-bf63b43ddcab"
+    },
+    {
+      "params": {
+        "media": {
+          "disableImageZooming": false
+        },
+        "answers": [
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">هذا سيزيد من مشكلة نقص الأراضي الزراعية.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">بتشجيع البناء على الأراضي الزراعية لتوفير مساكن أكثر</p>"
+          },
+          {
+            "correct": true,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">صحيح، هذا الحل يوفر مساكن ويحمي الأراضي الزراعية كما أشارت الآيات.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">بتخطيط بناء مساكن على المسطحات المائية لحماية الأراضي الزراعية</p>"
+          },
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">هذا غير عملي وقد يزيد من أزمة الإسكان.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">بمنع البناء بالقرب من الأنهار والمياه تماماً</p>"
+          },
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">هذا لن يحل المشكلة بل قد يزيدها سوءاً.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">بعدم اتخاذ أي إجراء والاعتماد على الحلول التقليدية</p>"
+          }
+        ],
+        "overallFeedback": [
+          {
+            "from": 0,
+            "to": 100
+          }
+        ],
+        "behaviour": {
+          "enableRetry": true,
+          "enableSolutionsButton": true,
+          "enableCheckButton": true,
+          "type": "single",
+          "singlePoint": true,
+          "randomAnswers": true,
+          "showSolutionsRequiresInput": true,
+          "confirmCheckDialog": false,
+          "confirmRetryDialog": false,
+          "autoCheck": true,
+          "passPercentage": 100,
+          "showScorePoints": true
+        },
+        "UI": {
+          "checkAnswerButton": "Check",
+          "submitAnswerButton": "Submit",
+          "showSolutionButton": "Show solution",
+          "tryAgainButton": "Retry",
+          "tipsLabel": "Show tip",
+          "scoreBarLabel": "You got :num out of :total points",
+          "tipAvailable": "Tip available",
+          "feedbackAvailable": "Feedback available",
+          "readFeedback": "Read feedback",
+          "wrongAnswer": "Wrong answer",
+          "correctAnswer": "Correct answer"
+        },
+        "confirmCheck": {
+          "header": "Finish?",
+          "body": "Are you sure you wish to finish?",
+          "cancelLabel": "Cancel",
+          "confirmLabel": "Finish"
+        },
+        "confirmRetry": {
+          "header": "Retry?",
+          "body": "Are you sure you wish to retry?",
+          "cancelLabel": "Cancel",
+          "confirmLabel": "Confirm"
+        },
+        "question": "<p> </p><p style=\"text-align:left\">إذا كنت مسؤولاً عن التخطيط العمراني في بلدك، كيف يمكنك تطبيق الدروس المستفادة من آيات أنهار الجنة؟</p><p> </p>"
+      },
+      "library": "H5P.MultiChoice 1.16",
+      "metadata": {
+        "contentType": "Multiple Choice",
+        "license": "U",
+        "title": "إذا كنت مسؤولاً عن التخطيط العمراني في بلدك، كيف يمكنك تطبيق الدروس المستفادة من آيات أنهار الجنة؟",
+        "authors": [],
+        "changes": [],
+        "extraTitle": "إذا كنت مسؤولاً عن التخطيط العمراني في بلدك، كيف يمكنك تطبيق الدروس المستفادة من آيات أنهار الجنة؟"
+      },
+      "subContentId": "915b090a-49b8-4ec9-b3d1-d2ee996fc1ea"
+    },
+    {
+      "params": {
+        "media": {
+          "disableImageZooming": false
+        },
+        "answers": [
+          {
+            "correct": true,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">صحيح، الجنة لها نعيم ومفاهيم تختلف عن الدنيا.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">بأن الجنة تختلف عن الدنيا في العادات والتقاليد</p>"
+          },
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">غير صحيح، الآيات تشمل الرجال أيضاً.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">بأن ذلك خاص بالنساء فقط</p>"
+          },
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">غير صحيح، الآيات واضحة في هذا الشأن.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">بأن ذلك خطأ في تفسير الآيات</p>"
+          },
+          {
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "<p style=\"text-align:left\">غير صحيح، النعيم في الجنة عام لجميع المؤمنين بغض النظر عن ثقافاتهم.</p>",
+              "notChosenFeedback": ""
+            },
+            "text": "<p style=\"text-align:left\">بأن ذلك يعكس ثقافة العرب فقط</p>"
+          }
+        ],
+        "overallFeedback": [
+          {
+            "from": 0,
+            "to": 100
+          }
+        ],
+        "behaviour": {
+          "enableRetry": true,
+          "enableSolutionsButton": true,
+          "enableCheckButton": true,
+          "type": "single",
+          "singlePoint": true,
+          "randomAnswers": true,
+          "showSolutionsRequiresInput": true,
+          "confirmCheckDialog": false,
+          "confirmRetryDialog": false,
+          "autoCheck": true,
+          "passPercentage": 100,
+          "showScorePoints": true
+        },
+        "UI": {
+          "checkAnswerButton": "Check",
+          "submitAnswerButton": "Submit",
+          "showSolutionButton": "Show solution",
+          "tryAgainButton": "Retry",
+          "tipsLabel": "Show tip",
+          "scoreBarLabel": "You got :num out of :total points",
+          "tipAvailable": "Tip available",
+          "feedbackAvailable": "Feedback available",
+          "readFeedback": "Read feedback",
+          "wrongAnswer": "Wrong answer",
+          "correctAnswer": "Correct answer"
+        },
+        "confirmCheck": {
+          "header": "Finish?",
+          "body": "Are you sure you wish to finish?",
+          "cancelLabel": "Cancel",
+          "confirmLabel": "Finish"
+        },
+        "confirmRetry": {
+          "header": "Retry?",
+          "body": "Are you sure you wish to retry?",
+          "cancelLabel": "Cancel",
+          "confirmLabel": "Confirm"
+        },
+        "question": "<p> </p><p style=\"text-align:left\">كيف يمكن تفسير ارتداء الرجال للأساور في الجنة في ضوء الثقافات التي ترى ذلك غير مقبول؟</p><p> </p>"
+      },
+      "library": "H5P.MultiChoice 1.16",
+      "metadata": {
+        "contentType": "Multiple Choice",
+        "license": "U",
+        "title": "كيف يمكن تفسير ارتداء الرجال للأساور في الجنة في ضوء الثقافات التي ترى ذلك غير مقبول؟",
+        "authors": [],
+        "changes": [],
+        "extraTitle": "كيف يمكن تفسير ارتداء الرجال للأساور في الجنة في ضوء الثقافات التي ترى ذلك غير مقبول؟"
+      },
+      "subContentId": "b8bfd80a-542b-4a56-99e2-477de3ab5236"
+    }
+  ],
+  "disableBackwardsNavigation": false,
+  "randomQuestions": false,
+  "endGame": {
+    "showResultPage": true,
+    "showSolutionButton": true,
+    "showRetryButton": true,
+    "noResultMessage": "Finished",
+    "message": "Your result:",
+    "scoreBarLabel": "You got @finals out of @totals points",
+    "overallFeedback": [
+      {
+        "from": 0,
+        "to": 100
+      }
+    ],
+    "solutionButtonText": "Show solution",
+    "retryButtonText": "Retry",
+    "finishButtonText": "Finish",
+    "submitButtonText": "Submit",
+    "showAnimations": false,
+    "skippable": false,
+    "skipButtonText": "Skip video"
+  },
+  "override": {
+    "checkButton": true
+  },
+  "texts": {
+    "prevButton": "Previous question",
+    "nextButton": "Next question",
+    "finishButton": "Finish",
+    "submitButton": "Submit",
+    "textualProgress": "Question: @current of @total questions",
+    "jumpToQuestion": "Question %d of %total",
+    "questionLabel": "Question",
+    "readSpeakerProgress": "Question @current of @total",
+    "unansweredText": "Unanswered",
+    "answeredText": "Answered",
+    "currentQuestionText": "Current question",
+    "navigationLabel": "Questions"
+  },
+  "backgroundImage": {
+    "path": "../../../images/Fatiha5.png",
+    "mime": "image/png",
+    "copyright": {
+      "license": "U"
+    },
+    "width": 52,
+    "height": 52
+  },
+  "headline": null
+}
